@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="theme.js"></script>
+  <title>The Laws of San Andreas — Knightshift RP</title>
+  <meta name="description" content="The Knightshift RP Criminal Code, controlled substances laws, municipal by-laws, and San Andreas Highway Traffic Act.">
+  <meta name="theme-color" content="#0B111A">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            midnight: '#f5f5f1', slate900: '#ffffff', steel: '#d3d9dc',
+            gold: '#805214', amber: '#6b4512', tac: '#315f7d', silver: '#526471',
+            ink: '#142b3a', body: '#334754'
+          },
+          fontFamily: { display: ['Georgia', 'serif'], sans: ['Inter', 'system-ui', 'sans-serif'] }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-midnight text-body font-sans antialiased">
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[100] focus:bg-gold focus:text-black focus:px-4 focus:py-2 focus:rounded">Skip to content</a>
+  <header class="fixed inset-x-0 top-0 z-50 border-b border-steel bg-midnight/80 backdrop-blur-md">
+    <div class="portal-strip border-b border-steel/70 bg-black/40">
+      <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-1 sm:px-6">
+        <p class="mono truncate">State of San Andreas &bull; Los Santos &amp; Blaine County<span class="hidden md:inline"> &bull; Public Access Portal</span></p>
+        <p class="mono flex shrink-0 items-center gap-2 text-emerald-300"><span class="pulse-dot" aria-hidden="true"></span><span><span class="hidden sm:inline">City Status: </span>Public &bull; No Paywalls</span></p>
+      </div>
+    </div>
+    <div class="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6">
+      <a href="index.html" class="flex items-center gap-2 font-display text-2xl font-bold uppercase tracking-wide text-ink">
+        <svg class="h-7 w-7 text-gold" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.2 8 11 4.6-1.8 8-6 8-11V5l-8-3Zm0 4 1.8 3.6 4 .6-2.9 2.8.7 4L12 15l-3.6 2 .7-4L6.2 10.2l4-.6L12 6Z"/></svg>
+        Knightshift <span class="text-gold">RP</span>
+      </a>
+      <nav aria-label="Primary" class="hidden xl:block">
+        <ul class="flex items-center gap-7 text-sm font-medium">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="index.html#about">About</a></li>
+          <li><a class="nav-link" href="careers.html">Careers</a></li>
+          <li><a class="nav-link" href="gangs.html">Gangs</a></li>
+          <li><a class="nav-link" href="systems.html">Systems</a></li>
+          <li><a class="nav-link" href="fleet.html">Fleet &amp; Map</a></li>
+          <li><a class="nav-link" href="bulletin.html">Bulletin</a></li>
+          <li><a class="nav-link" href="procedures.html" aria-current="page">SOPs &amp; Rules</a></li>
+        </ul>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a href="https://cfx.re/join/gaq47kq" target="_blank" rel="noopener noreferrer" class="btn-outline hidden px-4 sm:inline-flex">Connect</a>
+        <a href="https://discord.gg/JYqfQSqgw8" target="_blank" rel="noopener noreferrer" class="btn-gold hidden sm:inline-flex">Join Discord</a>
+        <button id="menu-btn" class="xl:hidden rounded p-2 text-ink" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+          <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <nav id="mobile-menu" aria-label="Mobile" class="hidden border-t border-steel bg-midnight xl:hidden">
+      <ul class="flex flex-col gap-1 p-4 text-base font-medium">
+        <li><a class="block rounded px-3 py-2 hover:bg-steel" href="index.html">Home</a></li>
+        <li><a class="block rounded px-3 py-2 hover:bg-steel" href="index.html#about">About</a></li>
+        <li><a class="block rounded px-3 py-2 hover:bg-steel" href="careers.html">Careers</a></li>
+        <li><a class="block rounded px-3 py-2 hover:bg-steel" href="gangs.html">Gangs</a></li>
+        <li><a class="block rounded px-3 py-2 hover:bg-steel" href="systems.html">Systems</a></li>
+        <li><a class="block rounded px-3 py-2 hover:bg-steel" href="fleet.html">Fleet &amp; Map</a></li>
+        <li><a class="block rounded px-3 py-2 hover:bg-steel" href="bulletin.html">Bulletin</a></li>
+        <li><a class="block rounded px-3 py-2 hover:bg-steel" href="procedures.html">SOPs &amp; Rules</a></li>
+        <li><a href="https://cfx.re/join/gaq47kq" target="_blank" rel="noopener noreferrer" class="btn-outline mt-2 w-full">Connect to Server</a></li>
+        <li><a href="https://discord.gg/JYqfQSqgw8" target="_blank" rel="noopener noreferrer" class="btn-gold mt-2 w-full">Join Discord</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div class="section page-top">
+      <div class="mx-auto max-w-6xl laws-content">
+        <div>
+          <p class="eyebrow">Public Documents &bull; Provincial Laws</p>
+          <h1 class="h2">The Laws of San Andreas</h1>
+          <p class="text-lg">Criminal Code, Controlled Substances Act, Municipal By-Laws &amp; San Andreas Highway Traffic Act (SAHTA)</p>
+          <dl class="card mt-6">
+            <div><dt class="inline font-semibold">Jurisdiction:</dt> <dd class="inline">State of San Andreas (Los Santos County / Blaine County)</dd></div>
+            <div><dt class="inline font-semibold">Document Classification:</dt> <dd class="inline">Master Penal Code, Statutory Legislation &amp; Traffic Schedule</dd></div>
+            <div><dt class="inline font-semibold">Legal Framework:</dt> <dd class="inline">Modeled on the Criminal Code of Canada, the Controlled Drugs and Substances Act (CDSA), the Ontario Highway Traffic Act (HTA), and Canadian Municipal By-Laws (adapted for Knightshift RP)</dd></div>
+            <div><dt class="inline font-semibold">Effective Date:</dt> <dd class="inline">December 2026</dd></div>
+          </dl>
+          <p class="imports-box mt-6"><strong>Sentencing Conversion Rule:</strong> 1 RP “month” = 1 minute of real-life (IRL) time (for example, 5 months = 5 minutes IRL; 15 months = 15 minutes IRL; 60 months = 60 minutes IRL).</p>
+          <p class="mt-4"><a class="text-gold underline underline-offset-4" href="procedures.html">Back to SOPs &amp; Rules</a> &bull; <a class="text-gold underline underline-offset-4" href="https://docs.google.com/document/d/1IgrxRyAjgY2hT3gSbDlH7MUWQZ2V_scf3YJp4c9XYG8/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Open Google Doc</a></p>
+          <p>On smaller screens, scroll the tables horizontally to see every column.</p>
+        </div>
+
+        <nav aria-label="Laws contents" class="card">
+          <h2 class="h3">On this page</h2>
+          <ul class="laws-contents">
+            <li><a href="#classification">Classification &amp; sentencing</a></li>
+            <li><a href="#criminal-code">Criminal Code</a></li>
+            <li><a href="#cdsa">Controlled substances</a></li>
+            <li><a href="#bylaws">Municipal by-laws</a></li>
+            <li><a href="#traffic">Traffic schedule</a></li>
+            <li><a href="#enforcement">Enforcement &amp; disputes</a></li>
+          </ul>
+        </nav>
+
+        <section id="classification">
+          <h2 class="h2">1. Classification of Offences &amp; Sentencing Framework</h2>
+          <p>All offences committed within Los Santos County and Blaine County fall into four statutory tiers. All custodial durations in this document are listed in RP months, where 1 month = 1 minute IRL (e.g., 5 months = 5 minutes IRL):</p>
+          <ul class="list">
+            <li><strong>Municipal By-Laws (Administrative / Ticketable):</strong> Local quality-of-life, parking, noise, and property regulations enforced via set fines; no criminal record is entered in the MDT.</li>
+            <li><strong>San Andreas Highway Traffic Act — SAHTA (Provincial/State Offences):</strong> Traffic, licensing, vehicle equipment, and roadway safety rules enforced via citations, demerit points, roadside licence suspensions, impoundments, or summons.</li>
+            <li><strong>Summary Conviction Offences:</strong> Less serious Criminal Code offences handled via arrest, MDT processing, fines, and shorter custodial terms.</li>
+            <li><strong>Indictable Offences:</strong> Serious Criminal Code and CDSA offences involving violence, weapons, organized crime, major theft, or narcotics trafficking. Carries permanent MDT records, higher fines, asset seizure, and extended custodial sentences.</li>
+          </ul>
+        </section>
+
+        <section id="criminal-code">
+          <h2 class="h2">2. Criminal Code of San Andreas</h2>
+          <h3 class="h3">2.1 Offences Against the Person</h3>
+          <div class="laws-table-wrap" role="region" aria-label="Offences against the person" tabindex="0">
+            <table class="laws-table">
+              <thead><tr><th scope="col">Code</th><th scope="col">Offence</th><th scope="col">Class</th><th scope="col">Fine / Range</th><th scope="col">Custodial (1 mo = 1 min IRL) / Notes</th></tr></thead>
+              <tbody>
+                <tr><td>SA-CC 231(2)</td><td>First-Degree Murder (Planned &amp; Deliberate / Peace Officer)</td><td>Indictable</td><td>$25,000+</td><td>60+ Months / 60+ min IRL (or Life / Hold)</td></tr>
+                <tr><td>SA-CC 231(7)</td><td>Second-Degree Murder (Intentional, Unplanned)</td><td>Indictable</td><td>$15,000+</td><td>45–60 Months (45–60 min IRL)</td></tr>
+                <tr><td>SA-CC 234</td><td>Manslaughter / Criminal Negligence Causing Death</td><td>Indictable</td><td>$10,000</td><td>30–45 Months (30–45 min IRL)</td></tr>
+                <tr><td>SA-CC 239</td><td>Attempted Murder</td><td>Indictable</td><td>$10,000</td><td>30–40 Months (30–40 min IRL)</td></tr>
+                <tr><td>SA-CC 279(1)</td><td>Kidnapping / Forcible Confinement</td><td>Indictable</td><td>$7,500</td><td>20–30 Months (20–30 min IRL)</td></tr>
+                <tr><td>SA-CC 268</td><td>Aggravated Assault (Wounds, Maims, Endangers Life)</td><td>Indictable</td><td>$5,000</td><td>15–25 Months (15–25 min IRL)</td></tr>
+                <tr><td>SA-CC 267</td><td>Assault with a Weapon / Causing Bodily Harm</td><td>Indictable</td><td>$3,500</td><td>12–20 Months (12–20 min IRL)</td></tr>
+                <tr><td>SA-CC 270</td><td>Assaulting a Peace Officer / First Responder (EMS/Fire)</td><td>Indictable</td><td>$5,000</td><td>15–25 Months (15–25 min IRL)</td></tr>
+                <tr><td>SA-CC 266</td><td>Simple Assault</td><td>Summary</td><td>$750</td><td>0–5 Months / 0–5 min IRL (or Citation)</td></tr>
+                <tr><td>SA-CC 264.1</td><td>Uttering Threats (Death / Bodily Harm / Property)</td><td>Summary</td><td>$1,000</td><td>0–5 Months (0–5 min IRL)</td></tr>
+                <tr><td>SA-CC 270.01</td><td>Resisting Arrest / Obstructing a Peace Officer</td><td>Summary</td><td>$1,250</td><td>5–10 Months (5–10 min IRL)</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h3 class="h3">2.2 Property, Theft &amp; Financial Crimes</h3>
+          <div class="laws-table-wrap" role="region" aria-label="Property, theft and financial crimes" tabindex="0">
+            <table class="laws-table">
+              <thead><tr><th scope="col">Code</th><th scope="col">Offence</th><th scope="col">Class</th><th scope="col">Fine / Range</th><th scope="col">Custodial (1 mo = 1 min IRL) / Notes</th></tr></thead>
+              <tbody>
+                <tr><td>SA-CC 343</td><td>Armed Robbery (Firearm / Weapon Used)</td><td>Indictable</td><td>$7,500</td><td>20–35 Months (20–35 min IRL)</td></tr>
+                <tr><td>SA-CC 344</td><td>Robbery (Force / Intimidation, No Firearm)</td><td>Indictable</td><td>$4,000</td><td>12–20 Months (12–20 min IRL)</td></tr>
+                <tr><td>SA-CC 348(1)</td><td>Break &amp; Enter (Dwelling / Commercial)</td><td>Indictable</td><td>$3,500</td><td>10–18 Months (10–18 min IRL)</td></tr>
+                <tr><td>SA-CC 333.1</td><td>Theft of a Motor Vehicle (Grand Theft Auto)</td><td>Indictable</td><td>$3,000</td><td>10–15 Months / min IRL + Impound</td></tr>
+                <tr><td>SA-CC 334(a)</td><td>Theft Over $5,000</td><td>Indictable</td><td>$2,500</td><td>8–15 Months (8–15 min IRL)</td></tr>
+                <tr><td>SA-CC 334(b)</td><td>Theft Under $5,000</td><td>Summary</td><td>$750</td><td>0–5 Months (0–5 min IRL)</td></tr>
+                <tr><td>SA-CC 354</td><td>Possession of Property Obtained by Crime</td><td>Summary / Ind.</td><td>$1,500 – $3,000</td><td>5–12 Months / min IRL + Seizure</td></tr>
+                <tr><td>SA-CC 433</td><td>Arson (Disregard for Human Life / Property)</td><td>Indictable</td><td>$8,000</td><td>20–30 Months (20–30 min IRL)</td></tr>
+                <tr><td>SA-CC 430</td><td>Mischief / Property Damage Over $5,000</td><td>Summary / Ind.</td><td>$1,500</td><td>5–10 Months / min IRL + Restitution</td></tr>
+                <tr><td>SA-CC 380</td><td>Fraud / Extortion / Identity Theft</td><td>Indictable</td><td>$5,000</td><td>12–20 Months (12–20 min IRL)</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h3 class="h3">2.3 Firearms, Weapons &amp; Public Order</h3>
+          <div class="laws-table-wrap" role="region" aria-label="Firearms, weapons and public order" tabindex="0">
+            <table class="laws-table">
+              <thead><tr><th scope="col">Code</th><th scope="col">Offence</th><th scope="col">Class</th><th scope="col">Fine / Range</th><th scope="col">Custodial (1 mo = 1 min IRL) / Notes</th></tr></thead>
+              <tbody>
+                <tr><td>SA-CC 92</td><td>Possession of Unauthorized Prohibited / Restricted Firearm</td><td>Indictable</td><td>$5,000</td><td>15–25 Months / min IRL + Seizure</td></tr>
+                <tr><td>SA-CC 95</td><td>Possession of Loaded Prohibited Firearm (No Licence)</td><td>Indictable</td><td>$6,500</td><td>20–30 Months / min IRL + Seizure</td></tr>
+                <tr><td>SA-CC 90</td><td>Carrying a Concealed Weapon</td><td>Summary / Ind.</td><td>$2,000</td><td>5–12 Months / min IRL + Seizure</td></tr>
+                <tr><td>SA-CC 87</td><td>Pointing a Firearm</td><td>Summary / Ind.</td><td>$2,500</td><td>8–15 Months (8–15 min IRL)</td></tr>
+                <tr><td>SA-CC 244</td><td>Discharging a Firearm with Intent / Recklessly</td><td>Indictable</td><td>$6,000</td><td>15–25 Months (15–25 min IRL)</td></tr>
+                <tr><td>SA-CC 99</td><td>Weapons Trafficking / Manufacturing</td><td>Indictable</td><td>$10,000</td><td>25–40 Months / min IRL + Seizure</td></tr>
+                <tr><td>SA-CC 129</td><td>Obstruction of Justice / Tampering with Evidence</td><td>Indictable</td><td>$3,000</td><td>10–15 Months (10–15 min IRL)</td></tr>
+                <tr><td>SA-CC 130</td><td>Personating a Peace Officer / EMS / Fire</td><td>Indictable</td><td>$4,000</td><td>12–20 Months (12–20 min IRL)</td></tr>
+                <tr><td>SA-CC 145</td><td>Failure to Comply with Court Order / Bail</td><td>Summary</td><td>$1,500</td><td>5–10 Months (5–10 min IRL)</td></tr>
+                <tr><td>SA-CC 175</td><td>Causing a Disturbance / Public Fighting</td><td>Summary</td><td>$500</td><td>0–5 Months / 0–5 min IRL (or Citation)</td></tr>
+                <tr><td>SA-CC 467.11</td><td>Participation in a Criminal Organization (Gang Charge)</td><td>Indictable</td><td>$10,000+</td><td>20–35 Months / min IRL (Add-on)</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="cdsa">
+          <h2 class="h2">3. Controlled Drugs &amp; Substances Act (CDSA) &amp; Cannabis Policy</h2>
+          <p>Cannabis is legal for adults of age in San Andreas (modeled on Canadian legalization). Licensed dispensaries and personal possession within legal limits are permitted; the CDSA targets illicit hard-drug chains (Cocaine, Methamphetamine, Heroin, and LSD) and unlawful commercial cannabis operations. All custodial durations use 1 month = 1 minute IRL (e.g., 5 months = 5 minutes IRL).</p>
+          <div class="laws-table-wrap mt-4" role="region" aria-label="Controlled substances offences" tabindex="0">
+            <table class="laws-table">
+              <thead><tr><th scope="col">Code</th><th scope="col">Offence</th><th scope="col">Class</th><th scope="col">Fine / Range</th><th scope="col">Custodial (1 mo = 1 min IRL) / Notes</th></tr></thead>
+              <tbody>
+                <tr><td>SA-CDSA 4(1)</td><td>Simple Possession (Personal Use — Cocaine, Meth, Heroin, LSD)</td><td>Summary</td><td>$1,000</td><td>0–8 Months / min IRL + Confiscation</td></tr>
+                <tr><td>SA-CDSA 5(1)</td><td>Possession for the Purpose of Trafficking (Bulk / Bricks)</td><td>Indictable</td><td>$5,000</td><td>15–25 Months / min IRL + Confiscation</td></tr>
+                <tr><td>SA-CDSA 5(2)</td><td>Trafficking of a Controlled Substance</td><td>Indictable</td><td>$7,500</td><td>20–35 Months / min IRL + Asset Seizure</td></tr>
+                <tr><td>SA-CDSA 7(1)</td><td>Production / Manufacturing (Cooking / Pressing Bricks)</td><td>Indictable</td><td>$10,000</td><td>25–40 Months / min IRL + Lab Seizure</td></tr>
+                <tr><td>SA-CDSA 7.1</td><td>Possession of Precursor Chemicals / Lab Equipment</td><td>Summary / Ind.</td><td>$2,500</td><td>8–15 Months / min IRL + Confiscation</td></tr>
+                <tr><td>SA-CDSA 6(1)</td><td>Importing / Exporting Controlled Substances</td><td>Indictable</td><td>$12,000</td><td>30–45 Months / min IRL + Seizure</td></tr>
+                <tr><td>SA-CAN 12</td><td>Unlicensed Cannabis Distribution / Excessive Possession</td><td>Summary / By-Law</td><td>$500 – $2,000</td><td>0–15 Months / min IRL (Licensed sales exempt)</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="bylaws">
+          <h2 class="h2">4. Municipal By-Laws (Los Santos &amp; Blaine County)</h2>
+          <ul class="list">
+            <li><strong>Noise &amp; Public Nuisance (BL-101):</strong> Unreasonable amplified sound, engine revving, or disruptive conduct in residential zones between 11:00 PM and 7:00 AM (110–250).</li>
+            <li><strong>Parking &amp; Street Obstruction (BL-102):</strong> Parking within 3 metres of a hydrant, blocking driveways/loading zones, double-parking, or abandoning vehicles on public roads (100–250 + SADOT Tow).</li>
+            <li><strong>Open Alcohol &amp; Public Intoxication (BL-103):</strong> Open alcohol containers or public disturbances outside licensed venues ($215 + Confiscation).</li>
+            <li><strong>Trespassing &amp; Active Scene Perimeters (BL-104):</strong> Entering closed premises or crossing cones/barriers into active Police, EMS, Fire, or SADOT zones (250–500).</li>
+            <li><strong>Littering &amp; Illegal Dumping (BL-105):</strong> Disposing of refuse, scrap, or vehicle parts on roadways or public land (180–500).</li>
+          </ul>
+        </section>
+
+        <section id="traffic">
+          <h2 class="h2">5. San Andreas Highway Traffic Act (SAHTA) — 30-Infraction Schedule</h2>
+          <p>Roadside powers include the Move Over Law (s. 159) for stopped emergency and SADOT vehicles, Stunt Driving (s. 172) at 40+ km/h over under 80 km/h, 50+ km/h over at 80+ km/h, or 150+ km/h anywhere (30-day suspension + 14-day impound), and doubled speeding base rates in Community Safety and active SADOT roadwork zones. Jail conversions follow 1 month = 1 minute IRL (e.g., 5 months = 5 minutes IRL).</p>
+          <div class="laws-table-wrap mt-4" role="region" aria-label="SAHTA 30-infraction schedule" tabindex="0">
+            <table class="laws-table">
+              <thead><tr><th scope="col">#</th><th scope="col">Infraction / Offence Type</th><th scope="col">Statute / Code</th><th scope="col">Set Fine / Range</th><th scope="col">Demerit Pts</th><th scope="col">Jail (1 mo = 1 min IRL) / Roadside Action</th></tr></thead>
+              <tbody>
+                <tr><td>1</td><td>Drive Motor Vehicle — No Permit</td><td>SAHTA s. 7(1)(a)</td><td>$125</td><td>0</td><td>Warning / Verification</td></tr>
+                <tr><td>2</td><td>Fail to Carry Driver’s Licence</td><td>SAHTA s. 33(1)</td><td>$110</td><td>0</td><td>Verbal warning possible</td></tr>
+                <tr><td>3</td><td>Drive While Licence Suspended</td><td>SAHTA s. 53(1)</td><td>$1,000 – $5,000</td><td>0</td><td>7-day impound; Court summons</td></tr>
+                <tr><td>4</td><td>Expired Plates / Validation</td><td>SAHTA s. 7(1)(b)</td><td>$110</td><td>0</td><td>Compliance notice</td></tr>
+                <tr><td>5</td><td>Obstructed / Missing Licence Plate</td><td>SAHTA s. 13(2)</td><td>$110</td><td>0</td><td>Fix-it order</td></tr>
+                <tr><td>6</td><td>Speeding: 1–19 km/h Over</td><td>SAHTA s. 128</td><td>$2.50 / km/h + surcharge</td><td>0–3</td><td>Citation</td></tr>
+                <tr><td>7</td><td>Speeding: 20–29 km/h Over</td><td>SAHTA s. 128</td><td>$3.75 / km/h + surcharge</td><td>3</td><td>Citation</td></tr>
+                <tr><td>8</td><td>Speeding: 30–49 km/h Over</td><td>SAHTA s. 128</td><td>$6.00 / km/h + surcharge</td><td>4</td><td>Citation</td></tr>
+                <tr><td>9</td><td>Speeding in Community Safety / Work Zone</td><td>SAHTA s. 128 (CSZ)</td><td>Doubled Base Rate</td><td>0–4</td><td>Citation (SADOT / School Zone)</td></tr>
+                <tr><td>10</td><td>Stunt Driving / Street Racing (40+/50+ or 150+)</td><td>SAHTA s. 172</td><td>$2,000 – $10,000</td><td>6</td><td>30-day susp. + 14-day impound</td></tr>
+                <tr><td>11</td><td>Careless Driving</td><td>SAHTA s. 130</td><td>$490</td><td>6</td><td>Citation / Court option</td></tr>
+                <tr><td>12</td><td>Dangerous Operation of a Conveyance</td><td>CC s. 320.13</td><td>$1,500+ (Court)</td><td>N/A</td><td>10–20 mos (10–20 min IRL); Criminal record</td></tr>
+                <tr><td>13</td><td>Impaired Driving / Over 80 (BAC 0.08+)</td><td>CC s. 320.14</td><td>$1,000 – $2,000+</td><td>N/A</td><td>90-day susp. + 7-day impound</td></tr>
+                <tr><td>14</td><td>Warn Range BAC (0.05 – 0.079)</td><td>SAHTA s. 48</td><td>$250 – $450</td><td>0</td><td>3–30 day roadside suspension</td></tr>
+                <tr><td>15</td><td>Flight from Peace Officer (Evading)</td><td>CC s. 320.17</td><td>$2,500+ (Court)</td><td>N/A</td><td>15–30 mos (15–30 min IRL) + vehicle seizure</td></tr>
+                <tr><td>16</td><td>Fail to Stop — Red Light</td><td>SAHTA s. 144(18)</td><td>$325</td><td>3</td><td>Citation</td></tr>
+                <tr><td>17</td><td>Fail to Stop — Stop Sign</td><td>SAHTA s. 136(1)(a)</td><td>$110</td><td>3</td><td>Citation</td></tr>
+                <tr><td>18</td><td>Improper / Unsafe Lane Change</td><td>SAHTA s. 154(1)(a)</td><td>$110</td><td>3</td><td>Citation</td></tr>
+                <tr><td>19</td><td>Fail to Yield / Move Over (Emergency/SADOT)</td><td>SAHTA s. 159(2)</td><td>$490</td><td>3</td><td>Citation (Doubled on repeat)</td></tr>
+                <tr><td>20</td><td>Distracted Driving (Handheld Device)</td><td>SAHTA s. 78.1(1)</td><td>$615</td><td>3</td><td>3-day suspension on conviction</td></tr>
+                <tr><td>21</td><td>Seatbelt Violation (Driver / Passenger)</td><td>SAHTA s. 106</td><td>$240</td><td>2</td><td>Citation</td></tr>
+                <tr><td>22</td><td>Illegal / Excessive Window Tint or Lighting</td><td>SAHTA s. 62 / 73</td><td>$110</td><td>0</td><td>Inspection / Fix-it order</td></tr>
+                <tr><td>23</td><td>Defective / Unsafe Vehicle Equipment</td><td>SAHTA s. 84</td><td>$110 – $350</td><td>0</td><td>Out-of-service / Tow order</td></tr>
+                <tr><td>24</td><td>Unnecessary Noise / Excessive Exhaust</td><td>By-Law / SAHTA s. 75</td><td>$110</td><td>0</td><td>Citation</td></tr>
+                <tr><td>25</td><td>Illegal Parking (Hydrant / Fire Lane / Blocking)</td><td>Municipal By-Law</td><td>$100 – $250</td><td>0</td><td>Ticket / SADOT Tow</td></tr>
+                <tr><td>26</td><td>Open Alcohol Container in Vehicle</td><td>Liquor Control Act s. 42</td><td>$215</td><td>0</td><td>Confiscation + Citation</td></tr>
+                <tr><td>27</td><td>Trespassing / Crossing Active Perimeter</td><td>Trespass Act / By-Law</td><td>$250 – $500</td><td>0</td><td>Removal / Arrest on refusal</td></tr>
+                <tr><td>28</td><td>Theft Under $5,000 / Mischief</td><td>CC s. 334(b) / 430</td><td>$400 – $1,500</td><td>N/A</td><td>5–15 mos (5–15 min IRL); Restitution</td></tr>
+                <tr><td>29</td><td>Possession / Trafficking Controlled Substance</td><td>CDSA s. 4 / 5</td><td>$500 – $7,500</td><td>N/A</td><td>5–45 mos (5–45 min IRL) + Confiscation</td></tr>
+                <tr><td>30</td><td>Armed Robbery / Aggravated Assault</td><td>CC s. 344 / 268</td><td>$3,500 – $7,500</td><td>N/A</td><td>35–50 mos (35–50 min IRL); Criminal record</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="enforcement">
+          <h2 class="h2">6. Enforcement, Sentencing &amp; Dispute Resolution</h2>
+          <ul class="list">
+            <li><strong>Sentencing Time Conversion:</strong> All custodial sentences in this document are expressed in RP months on a 1:1 IRL minute basis (5 months = 5 minutes IRL).</li>
+            <li><strong>Charge Stacking &amp; Discretion:</strong> Officers may stack distinct offences from a single incident or exercise reasonable discretion where strong roleplay warrants it.</li>
+            <li><strong>Disputes &amp; Feedback:</strong> Submit out-of-character reviews regarding charges, impounds, or conduct in #tickets after the active scene concludes.</li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer class="border-t border-steel bg-slate900">
+    <div class="mx-auto grid max-w-7xl gap-6 px-4 py-10 text-center sm:px-6 md:grid-cols-3 md:items-center md:text-left">
+      <div>
+        <p class="font-display text-2xl font-bold uppercase text-ink">Knightshift <span class="text-gold">RP</span></p>
+        <p class="mono mt-1">State of San Andreas &bull; Los Santos &amp; Blaine County</p>
+      </div>
+      <p class="text-center text-sm">Knightshift RP &mdash; Created under The Serenity Project in partnership with GuberX Gaming</p>
+      <div class="flex flex-col items-center gap-3 md:items-end">
+        <div class="flex flex-wrap justify-center gap-3">
+          <a href="https://cfx.re/join/gaq47kq" target="_blank" rel="noopener noreferrer" class="btn-outline">Connect</a>
+          <a href="https://discord.gg/JYqfQSqgw8" target="_blank" rel="noopener noreferrer" class="btn-gold">Join Discord</a>
+        </div>
+        <p class="text-xs text-silver">&copy; 2026 Knightshift RP</p>
+      </div>
+    </div>
+    <p class="footer-bar mono"><span>Real Stories</span><span aria-hidden="true">&bull;</span><span>Strong Community</span><span aria-hidden="true">&bull;</span><span>Endless Possibilities</span></p>
+    <p class="border-t border-steel px-4 py-4 text-center text-xs text-silver">Not affiliated with Rockstar Games or Take-Two Interactive. 100% Lore-Friendly Community Server.</p>
+  </footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>

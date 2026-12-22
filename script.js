@@ -62,7 +62,7 @@ function markActive(link) {
     if (on) l.setAttribute('aria-current', 'page'); else l.removeAttribute('aria-current');
   });
 }
-markActive(pageLinks.find((l) => l.getAttribute('href') === here) || links[0]);
+markActive(pageLinks.find((l) => l.getAttribute('href') === (here === 'laws.html' ? 'procedures.html' : here)) || links[0]);
 const aboutEl = document.getElementById('about');
 const aboutLink = links.find((l) => l.getAttribute('href') === 'index.html#about');
 if (aboutEl && aboutLink) {
@@ -106,20 +106,3 @@ async function copyInvite() {
   showToast('Copied!');
 }
 document.querySelectorAll('[data-copy-invite]').forEach((b) => b.addEventListener('click', copyInvite));
-
-// ---- Community feed (giscus): loads only once repo-id and category-id are filled in ----
-const feed = document.getElementById('feed');
-if (feed && feed.dataset.repoId && feed.dataset.categoryId) {
-  const s = document.createElement('script');
-  s.src = 'https://giscus.app/client.js';
-  s.async = true;
-  s.crossOrigin = 'anonymous';
-  const attrs = {
-    repo: feed.dataset.repo, 'repo-id': feed.dataset.repoId,
-    category: feed.dataset.category, 'category-id': feed.dataset.categoryId,
-    mapping: 'specific', term: 'Community Feed', strict: '0', 'reactions-enabled': '1',
-    'emit-metadata': '0', 'input-position': 'top', theme: 'dark_dimmed', lang: 'en', loading: 'lazy'
-  };
-  Object.entries(attrs).forEach(([k, v]) => s.setAttribute('data-' + k, v));
-  feed.replaceChildren(s);
-}
