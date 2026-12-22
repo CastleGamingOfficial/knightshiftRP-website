@@ -94,39 +94,50 @@
   <main id="main">
     <!-- ============ B. HERO ============ -->
     <!-- IMAGE PLACEHOLDER: set a wide (min 1920x1080) midnight Los Santos skyline banner in style.css under `.hero-bg` -->
-    <section id="home" class="hero-bg relative flex items-center pt-36 pb-16 md:min-h-[88vh]">
-      <div class="mx-auto max-w-5xl px-4 text-center sm:px-6">
-        <!-- Official seal placeholder: swap for the real crest/logo -->
-        <svg class="reveal seal mx-auto mb-4 h-24 w-24 text-gold" viewBox="0 0 120 120" role="img" aria-label="Knightshift RP seal">
-          <defs><path id="seal-arc" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs>
-          <circle cx="60" cy="60" r="56" fill="#0B111A" stroke="currentColor" stroke-width="2"/>
-          <circle cx="60" cy="60" r="38" fill="none" stroke="currentColor" stroke-width="1"/>
-          <text font-size="9" letter-spacing="2.2" fill="currentColor" font-family="Inter, sans-serif" font-weight="600"><textPath href="#seal-arc" startOffset="0">KNIGHTSHIFT RP • LOS SANTOS • BLAINE COUNTY •</textPath></text>
-          <path d="M60 36 66 52h17L69 62l5 17-14-10-14 10 5-17-14-10h17z" fill="currentColor"/>
+    <section id="home" class="hero-bg relative flex items-center overflow-hidden pt-36 pb-28 md:min-h-[92vh]">
+      <!-- Dusk skyline silhouette (decorative) -->
+      <svg class="skyline" viewBox="0 0 1200 220" preserveAspectRatio="none" aria-hidden="true">
+        <path fill="#0a0f1c" d="M0 220V150l30-4v-20h28v22l20 2v-36h22v36h20V96h26v54l30 4v-58h18v58h24V110h30v44l24 4v-80l16-26 16 26v80h30v-52h28v52l26-4V58l12-34 12 34v104h30v-46h24v46h28V84h26v70l22 6v-28h34v28h22V40l14-26 14 26v128h26v-40h30v40l24-6v-46h28v52h26v-70h22v70h30V70l12-38 12 38v94h26v-30h30v30l30 4V110h26v52l28 6v-48h30v48h22V120h28v100z"/>
+        <path fill="#05080f" d="M70 220c0-60 8-90 10-120-24 2-44 14-52 30 10-28 34-40 56-38-6-14-20-22-38-22 24-2 44 8 50 24 4-18 18-30 34-34-12 10-16 22-16 34 22 2 40 14 46 32-14-12-32-16-46-12 0 30 6 60 4 106z"/>
+        <path fill="#05080f" d="M1090 220c0-60 8-90 10-120-24 2-44 14-52 30 10-28 34-40 56-38-6-14-20-22-38-22 24-2 44 8 50 24 4-18 18-30 34-34-12 10-16 22-16 34 22 2 40 14 46 32-14-12-32-16-46-12 0 30 6 60 4 106z"/>
+      </svg>
+      <div class="relative z-10 mx-auto max-w-5xl px-4 text-center sm:px-6">
+        <p class="reveal mono !text-silver"><span class="hidden sm:inline">A 100% Lore-Friendly Public Server &bull; </span>Created Under The Serenity Project</p>
+
+        <!-- Gold shield crest — swap for the official horse-head logo when ready -->
+        <svg class="reveal crest mx-auto mt-4 h-24 w-20" viewBox="0 0 100 120" role="img" aria-label="Knightshift RP crest">
+          <path d="M50 4 94 18v44c0 28-20 46-44 56C26 108 6 90 6 62V18L50 4Z" fill="#0B111A" stroke="#F59E0B" stroke-width="4"/>
+          <path d="M50 12 86 24v38c0 22-16 38-36 46C30 100 14 84 14 62V24l36-12Z" fill="none" stroke="#FBBF24" stroke-width="1.5"/>
+          <text x="50" y="80" text-anchor="middle" font-size="58" fill="#E5E7EB">&#9822;</text>
         </svg>
-        <p class="reveal mx-auto inline-block rounded-full border border-gold/40 bg-gold/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-widest text-gold sm:text-sm">
-          Official Community Portal &bull; 100% Lore-Friendly &bull; Canadian Laws &amp; Pricing
+
+        <h1 class="reveal chrome mt-2 font-display text-6xl font-extrabold uppercase italic leading-none sm:text-7xl lg:text-8xl">Knightshift RP</h1>
+        <p class="reveal subtitle mx-auto mt-3"><span>Los Santos &amp; Blaine County</span></p>
+        <p class="reveal script mt-4 text-3xl sm:text-4xl">Real Roleplay. No Paywalls.</p>
+
+        <p class="reveal mx-auto mt-5 max-w-2xl text-base text-body sm:text-lg">
+          Are you tired of pay-to-win, pay-to-import, pay-to-play, and pay-for-VIP servers? <em class="text-ink">Yeah, me too.</em> Knightshift RP is built for actual roleplay, not wallets.
         </p>
-        <h1 class="reveal mt-6 font-display text-6xl font-extrabold uppercase leading-none text-ink sm:text-7xl lg:text-8xl">
-          Real Roleplay.<br><span class="text-gold">No Paywalls.</span>
-        </h1>
-        <p class="reveal mx-auto mt-6 max-w-2xl text-lg text-body sm:text-xl">
-          Are you tired of pay-to-win, pay-to-import, pay-to-play, and pay-for-VIP servers? Yeah, me too. Knightshift RP is built for actual roleplay, not wallets.
-        </p>
-        <div class="reveal mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
-          <a href="https://discord.gg/JYqfQSqgw8" target="_blank" rel="noopener noreferrer" class="btn-gold text-lg">Join the Discord &amp; Fly In</a>
-          <a href="https://cfx.re/join/gaq47kq" target="_blank" rel="noopener noreferrer" class="btn-outline text-lg">Connect to Server</a>
-          <button type="button" data-copy-invite class="btn-outline text-lg">Copy Discord Invite</button>
+
+        <!-- Angled Discord banner -->
+        <a href="https://discord.gg/JYqfQSqgw8" target="_blank" rel="noopener noreferrer" class="reveal discord-banner mx-auto mt-8">
+          <svg class="h-10 w-10 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.2.5a18 18 0 0 0-6.4 0L8.6 3A19.7 19.7 0 0 0 3.7 4.4C.6 9 0 13.5.3 18a20 20 0 0 0 6 3l1.3-2.1c-.7-.3-1.4-.6-2-1l.5-.4a14.200 14.200 0 0 0 12.200 0l.5.4c-.6.4-1.300.7-2 1l1.300 2.100a20 20 0 0 0 6-3c.4-5.200-.6-9.700-3.800-13.600ZM8.700 15.300c-1.200 0-2.100-1.100-2.100-2.400s.9-2.400 2.100-2.400 2.100 1.100 2.100 2.400-.9 2.400-2.100 2.400Zm6.600 0c-1.200 0-2.100-1.100-2.100-2.400s.9-2.400 2.100-2.400 2.100 1.100 2.100 2.400-.9 2.400-2.100 2.400Z"/></svg>
+          <span class="text-left"><strong>Join the Discord &amp; Fly In Today!</strong><small>discord.gg/JYqfQSqgw8</small></span>
+        </a>
+
+        <div class="reveal mt-5 flex flex-col items-center justify-center gap-3 sm:flex-row">
+          <a href="https://cfx.re/join/gaq47kq" target="_blank" rel="noopener noreferrer" class="btn-gold">Connect to Server</a>
+          <button type="button" data-copy-invite class="btn-outline">Copy Discord Invite</button>
+          <a href="#careers" class="btn-outline">Explore Careers &amp; Features</a>
         </div>
-        <p class="reveal mt-4"><a href="#careers" class="text-sm font-medium text-silver underline decoration-gold/60 underline-offset-4 hover:text-ink">Explore Careers &amp; Features &darr;</a></p>
-        <ul class="reveal mx-auto mt-10 flex max-w-4xl flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm font-medium text-silver">
+        <ul class="reveal mx-auto mt-8 flex max-w-4xl flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm font-medium text-silver">
           <li>No Pay-to-Win</li>
           <li aria-hidden="true">|</li>
           <li>No VIP Tiers</li>
           <li aria-hidden="true">|</li>
           <li>Free Lore-Friendly Imports</li>
           <li aria-hidden="true">|</li>
-          <li>Built Under The Serenity Project &times; GuberX Gaming</li>
+          <li>Canadian Laws &amp; Pricing</li>
         </ul>
       </div>
     </section>
@@ -160,11 +171,13 @@
 
     <!-- ============ C. FREE IMPORTS BANNER ============ -->
     <section aria-labelledby="imports-title" class="px-4 pt-12 sm:px-6">
-      <div class="reveal mx-auto max-w-6xl rounded-2xl border border-gold/40 bg-gradient-to-r from-gold/15 via-slate900 to-tac/10 p-6 shadow-xl sm:p-8">
-        <div class="flex flex-col items-start gap-4 md:flex-row md:items-center md:justify-between">
+      <div class="reveal imports-box mx-auto max-w-6xl">
+        <div class="grid items-center gap-6 md:grid-cols-[auto_1fr_auto]">
+          <svg class="hidden h-16 w-16 text-gold md:block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 8 4.5v9L12 21l-8-4.500v-9L12 3Z"/><path d="m4 7.500 8 4.500 8-4.500M12 12v9M12 3v4.500"/></svg>
           <div>
-            <h2 id="imports-title" class="font-display text-3xl font-bold uppercase text-ink sm:text-4xl">Custom MLOs, Addon Clothing &amp; Lore-Friendly Vehicles <span class="text-gold">— 100% Free to Import.</span></h2>
-            <p class="mt-2 max-w-3xl">Bring your crew, your business, or your story to Los Santos &amp; Blaine County without paying a dime—as long as it's 100% lore-friendly.</p>
+            <h2 id="imports-title" class="font-display text-3xl font-extrabold uppercase italic text-gold sm:text-4xl">Free Custom Imports at No Charge!</h2>
+            <ul class="mt-2 flex flex-wrap gap-x-5 gap-y-1 text-ink"><li>&bull; Custom MLOs</li><li>&bull; Addon Clothing</li><li>&bull; Lore-Friendly Vehicles</li><li>&bull; &amp; More — 100% Free!</li></ul>
+            <p class="mt-2 max-w-3xl">Bring your own content to the city with zero paywalls — as long as it's 100% lore-friendly. Bring your crew, your business, or your story to Los Santos &amp; Blaine County.</p>
           </div>
           <a href="https://discord.gg/JYqfQSqgw8" target="_blank" rel="noopener noreferrer" class="btn-gold shrink-0">Ask on Discord</a>
         </div>
@@ -237,6 +250,8 @@
             <ul class="list"><li>Judge</li><li>Lawyer</li><li>Banker</li><li>Reporter</li></ul></article>
           <article class="card"><h3 class="h3">Commerce &amp; Services</h3>
             <ul class="list"><li>Real Estate</li><li>Vineyard</li><li>Hotdog Vendor</li><li>Garbage</li><li>Unemployed</li></ul></article>
+          <article class="card md:col-span-2"><h3 class="h3">Civilian Advantages</h3>
+            <ul class="list sm:grid-cols-2"><li>Custom MLOs &amp; free addon clothing</li><li>Lore-friendly personal vehicles</li><li>Realistic economy &amp; pricing</li><li>Live your own story from day one</li><li>Fully working scripts &amp; jobs</li></ul></article>
         </div>
       </div>
     </section>
@@ -258,6 +273,8 @@
             <ul class="list"><li>Madrazo Cartel</li><li>Bonelli Mob</li><li>Duggan Crime Family</li></ul></article>
           <article class="card reveal"><h3 class="h3">Mobs &amp; Motorcycle Clubs</h3>
             <ul class="list"><li>Angels of Death MC</li><li>The Lost MC</li><li>Kkangpae</li><li>Armenian Mob</li></ul></article>
+          <article class="card reveal md:col-span-2 lg:col-span-4"><h3 class="h3">Underworld Features</h3>
+            <ul class="list sm:grid-cols-2 lg:grid-cols-3"><li>13 open gangs — fill the roster</li><li>Bring your crew &amp; register today</li><li>Free lore-friendly MLO imports</li><li>Custom turf spots, stashes &amp; attire</li><li>In-house KS-DrugProcessing (Alpha)</li><li>100% free — zero paywalls</li></ul></article>
         </div>
         <div class="mt-8 text-center"><a href="https://discord.gg/JYqfQSqgw8" target="_blank" rel="noopener noreferrer" class="btn-gold">Claim Your Slot on Discord</a></div>
       </div>
@@ -273,9 +290,13 @@
             <p class="mb-3">4 full chains: Cocaine, Meth, Heroin &amp; LSD — no weed in this system.</p>
             <ul class="list"><li>Field harvesting</li><li>Brick pressing</li><li>Store-bought supplies</li><li>Anti-scuff protection</li><li>Automatic ingredient recovery if a cook fails</li></ul></article>
           <article class="card reveal"><h3 class="h3">In-House Roadworks Script</h3>
-            <p>A custom municipal road crew contract system built specifically for Knightshift RP.</p></article>
+            <p class="mb-3">A custom municipal road crew contract system built specifically for Knightshift RP.</p>
+            <ul class="list"><li>3 depots across the map</li><li>Grab truck, contract &amp; markers</li><li>Per-task pay + completion bonus</li><li>Clean despawn on shift end</li></ul></article>
           <article class="card reveal"><h3 class="h3">In-House Snowplow Script</h3>
-            <p>Dedicated plow mechanics and controls tailored for Blaine County weather operations.</p></article>
+            <p class="mb-3">Dedicated plow mechanics and controls tailored for Blaine County weather operations.</p>
+            <ul class="list"><li>Custom plow controls (/plowextras)</li><li>Multi-axis blade adjustments</li><li>Anti-hijack &amp; vehicle locks</li><li>Realistic snow clearance</li></ul></article>
+          <article class="card reveal lg:col-span-3"><h3 class="h3">Developer Promise</h3>
+            <ul class="list sm:grid-cols-2 lg:grid-cols-3"><li>Made from the ground up</li><li>Optimized, lag-free code</li><li>Active testing &amp; community feedback</li><li>Continuous in-house updates</li><li>Built for roleplay, not profit</li></ul></article>
         </div>
       </div>
     </section>
@@ -369,6 +390,7 @@
         <p class="text-xs text-silver">&copy; 2026 Knightshift RP</p>
       </div>
     </div>
+    <p class="footer-bar mono"><span>Real Stories</span><span aria-hidden="true">&bull;</span><span>Strong Community</span><span aria-hidden="true">&bull;</span><span>Endless Possibilities</span></p>
     <p class="border-t border-steel px-4 py-4 text-center text-xs text-silver">Not affiliated with Rockstar Games or Take-Two Interactive. 100% Lore-Friendly Community Server.</p>
   </footer>
 

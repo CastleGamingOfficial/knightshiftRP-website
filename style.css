@@ -125,6 +125,34 @@ body::before {
 
 @media (prefers-reduced-motion: reduce) { .tile { transition: none; } .stamp { transform: none; } }
 
+/* ===== Flyer-inspired look: dusk skyline, chrome wordmark, gold script, angled banners ===== */
+.hero-bg {
+  background:
+    linear-gradient(180deg, rgba(11,17,26,.0) 55%, #0B111A 100%),
+    linear-gradient(180deg, #131a38 0%, #2a2250 30%, #6b3a5c 58%, #d9743a 82%, #f2a04a 100%);
+}
+.skyline { position: absolute; left: 0; right: 0; bottom: 0; width: 100%; height: clamp(110px, 20vw, 220px); z-index: 1; pointer-events: none; }
+.crest { filter: drop-shadow(0 4px 14px rgba(0,0,0,.6)); }
+.chrome { background: linear-gradient(180deg, #fff 0%, #d6dbe6 35%, #8a93a6 52%, #e8ecf4 70%, #9aa3b5 100%); -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-stroke: 1px rgba(0,0,0,.25); filter: drop-shadow(0 3px 6px rgba(0,0,0,.65)); letter-spacing: .01em; }
+.subtitle { display: flex; align-items: center; gap: 1rem; max-width: 36rem; }
+.subtitle::before, .subtitle::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, transparent, rgba(255,255,255,.55)); }
+.subtitle::after { transform: scaleX(-1); }
+.subtitle span { font-family: "Barlow Condensed", sans-serif; font-weight: 600; letter-spacing: .3em; text-transform: uppercase; color: #F9FAFB; font-size: clamp(.8rem, 2.6vw, 1.15rem); text-shadow: 0 2px 6px rgba(0,0,0,.7); }
+.script { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-weight: 700; color: #FBBF24; text-shadow: 0 2px 8px rgba(0,0,0,.7); }
+
+.discord-banner { display: flex; align-items: center; justify-content: center; gap: 1rem; max-width: 40rem; padding: 1rem 2.2rem; color: #F9FAFB; background: linear-gradient(180deg, #1b2336, #0e1422); border: 1px solid var(--gold); clip-path: polygon(22px 0, calc(100% - 22px) 0, 100% 50%, calc(100% - 22px) 100%, 22px 100%, 0 50%); transition: transform .12s, filter .12s; }
+.discord-banner strong { display: block; font-family: "Barlow Condensed", sans-serif; font-style: italic; font-weight: 800; text-transform: uppercase; font-size: clamp(1.15rem, 4vw, 1.9rem); line-height: 1.1; }
+.discord-banner small { display: block; color: #FBBF24; font-weight: 600; letter-spacing: .04em; }
+.discord-banner svg { color: #818CF8; }
+.discord-banner:hover { filter: brightness(1.2); transform: translateY(-2px); }
+.discord-banner:active { transform: translateY(1px) scale(.98); }
+
+.imports-box { padding: 1.5rem; border: 1px solid var(--gold); border-radius: .9rem; background: linear-gradient(135deg, rgba(245,158,11,.14), rgba(17,24,39,.95) 55%); box-shadow: 0 0 0 1px rgba(245,158,11,.15), 0 12px 40px rgba(0,0,0,.4); }
+
+.card .h3 { color: #FBBF24; }
+.footer-bar { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem 1.2rem; padding: .9rem 1rem; border-top: 1px solid var(--gold); background: #070b13; color: #D1D5DB; letter-spacing: .25em; }
+@media (prefers-reduced-motion: reduce) { .discord-banner { transition: none; } }
+
 :focus-visible { outline: 3px solid #3B82F6; outline-offset: 2px; }
 
 /* Scroll reveal — only hidden when JS is running, so content is never lost */
