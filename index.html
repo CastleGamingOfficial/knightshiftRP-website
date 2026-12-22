@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Knightshift RP — Real Roleplay. No Paywalls.</title>
+  <meta name="description" content="Knightshift RP is a 100% lore-friendly public FiveM roleplay server set in Los Santos & Blaine County with Canadian laws and pricing. No pay-to-win. No VIP tiers.">
+  <meta name="theme-color" content="#0B111A">
+  <meta property="og:title" content="Knightshift RP — Real Roleplay. No Paywalls.">
+  <meta property="og:description" content="A 100% lore-friendly FiveM roleplay server. Free lore-friendly imports, Canadian laws & pricing.">
+  <meta property="og:type" content="website">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Tailwind via CDN (no build step needed) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            midnight: '#0B111A', slate900: '#111827', steel: '#1F2937',
+            gold: '#F59E0B', amber: '#D97706', tac: '#3B82F6', silver: '#9CA3AF',
+            ink: '#F9FAFB', body: '#D1D5DB'
+          },
+          fontFamily: {
+            display: ['"Barlow Condensed"', 'Oswald', 'sans-serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-midnight text-body font-sans antialiased">
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[100] focus:bg-gold focus:text-black focus:px-4 focus:py-2 focus:rounded">Skip to content</a>
+
+  <!-- ============ A. NAVIGATION ============ -->
+  <header class="fixed inset-x-0 top-0 z-50 border-b border-steel bg-midnight/80 backdrop-blur-md">
+    <!-- State portal strip -->
+    <div class="portal-strip border-b border-steel/70 bg-black/40">
+      <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-1 sm:px-6">
+        <p class="mono truncate">State of San Andreas &bull; Los Santos &amp; Blaine County<span class="hidden md:inline"> &bull; Public Access Portal</span></p>
+        <p class="mono flex shrink-0 items-center gap-2 text-emerald-300"><span class="pulse-dot" aria-hidden="true"></span><span><span class="hidden sm:inline">City Status: </span>Public &bull; No Paywalls</span></p>
+      </div>
+    </div>
+    <div class="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6">
+      <a href="#home" class="flex items-center gap-2 font-display text-2xl font-bold uppercase tracking-wide text-ink">
+        <!-- Crest placeholder: swap for official logo SVG/PNG -->
+        <svg class="h-7 w-7 text-gold" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.2 8 11 4.6-1.8 8-6 8-11V5l-8-3Zm0 4 1.8 3.6 4 .6-2.9 2.8.7 4L12 15l-3.6 2 .7-4L6.2 10.2l4-.6L12 6Z"/></svg>
+        Knightshift <span class="text-gold">RP</span>
+      </a>
+
+      <nav aria-label="Primary" class="hidden lg:block">
+        <ul class="flex items-center gap-7 text-sm font-medium">
+          <li><a class="nav-link" href="#home">Home</a></li>
+          <li><a class="nav-link" href="#about">About</a></li>
+          <li><a class="nav-link" href="#careers">Careers</a></li>
+          <li><a class="nav-link" href="#gangs">Gangs</a></li>
+          <li><a class="nav-link" href="#systems">Systems</a></li>
+          <li><a class="nav-link" href="#fleet">Fleet &amp; Map</a></li>
+        </ul>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="https://cfx.re/join/gaq47kq" target="_blank" rel="noopener noreferrer" class="btn-outline hidden px-4 sm:inline-flex">Connect</a>
+        <button type="button" data-copy-invite class="btn-outline hidden px-4 xl:inline-flex">Copy Invite</button>
+        <a href="https://discord.gg/JYqfQSqgw8" target="_blank" rel="noopener noreferrer" class="btn-gold hidden sm:inline-flex">Join Discord</a>
+        <button id="menu-btn" class="lg:hidden rounded p-2 text-ink" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+          <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobile-menu" aria-label="Mobile" class="hidden border-t border-steel bg-midnight lg:hidden">
+      <ul class="flex flex-col gap-1 p-4 text-base font-medium">
+        <li><a class="block rounded px-3 py-2 hover:bg-steel" href="#home">Home</a></li>
+        <li><a class="block rounded px-3 py-2 hover:bg-steel" href="#about">About</a></li>
+        <li><a class="block rounded px-3 py-2 hover:bg-steel" href="#careers">Careers</a></li>
+        <li><a class="block rounded px-3 py-2 hover:bg-steel" href="#gangs">Gangs</a></li>
+        <li><a class="block rounded px-3 py-2 hover:bg-steel" href="#systems">Systems</a></li>
+        <li><a class="block rounded px-3 py-2 hover:bg-steel" href="#fleet">Fleet &amp; Map</a></li>
+        <li><a href="https://cfx.re/join/gaq47kq" target="_blank" rel="noopener noreferrer" class="btn-outline mt-2 w-full">Connect to Server</a></li>
+        <li><a href="https://discord.gg/JYqfQSqgw8" target="_blank" rel="noopener noreferrer" class="btn-gold mt-2 w-full">Join Discord</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ============ B. HERO ============ -->
+    <!-- IMAGE PLACEHOLDER: set a wide (min 1920x1080) midnight Los Santos skyline banner in style.css under `.hero-bg` -->
+    <section id="home" class="hero-bg relative flex min-h-screen items-center pt-36 pb-16">
+      <div class="mx-auto max-w-5xl px-4 text-center sm:px-6">
+        <p class="reveal mx-auto inline-block rounded-full border border-gold/40 bg-gold/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-widest text-gold sm:text-sm">
+          100% Lore-Friendly Public Server &bull; Canadian Laws &amp; Pricing
+        </p>
+        <h1 class="reveal mt-6 font-display text-6xl font-extrabold uppercase leading-none text-ink sm:text-7xl lg:text-8xl">
+          Real Roleplay.<br><span class="text-gold">No Paywalls.</span>
+        </h1>
+        <p class="reveal mx-auto mt-6 max-w-2xl text-lg text-body sm:text-xl">
+          Are you tired of pay-to-win, pay-to-import, pay-to-play, and pay-for-VIP servers? Yeah, me too. Knightshift RP is built for actual roleplay, not wallets.
+        </p>
+        <div class="reveal mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
+          <a href="https://discord.gg/JYqfQSqgw8" target="_blank" rel="noopener noreferrer" class="btn-gold text-lg">Join the Discord &amp; Fly In</a>
+          <a href="https://cfx.re/join/gaq47kq" target="_blank" rel="noopener noreferrer" class="btn-outline text-lg">Connect to Server</a>
+          <button type="button" data-copy-invite class="btn-outline text-lg">Copy Discord Invite</button>
+        </div>
+        <p class="reveal mt-4"><a href="#careers" class="text-sm font-medium text-silver underline decoration-gold/60 underline-offset-4 hover:text-ink">Explore Careers &amp; Features &darr;</a></p>
+        <ul class="reveal mx-auto mt-10 flex max-w-4xl flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm font-medium text-silver">
+          <li>No Pay-to-Win</li>
+          <li aria-hidden="true">|</li>
+          <li>No VIP Tiers</li>
+          <li aria-hidden="true">|</li>
+          <li>Free Lore-Friendly Imports</li>
+          <li aria-hidden="true">|</li>
+          <li>Built Under The Serenity Project &times; GuberX Gaming</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ TICKER ============ -->
+    <section aria-label="San Andreas Transit and Dispatch Ticker" class="ticker border-y border-steel bg-black/50">
+      <div class="mx-auto flex max-w-7xl items-center">
+        <span class="mono z-10 shrink-0 border-r border-steel bg-slate900 px-3 py-2 text-gold sm:px-4">SA Transit &amp; Dispatch</span>
+        <div class="ticker-viewport">
+          <div class="ticker-track">
+            <p class="ticker-item mono">&bull; Free lore-friendly MLO, clothing &amp; vehicle imports &bull; 47 emergency vehicles with custom sirens &bull; SADOT rollback flatbeds active &bull; 100 slots / 60k weight inventory &bull; Canadian laws &amp; realistic pricing &bull;&nbsp;</p>
+            <p class="ticker-item mono" aria-hidden="true">&bull; Free lore-friendly MLO, clothing &amp; vehicle imports &bull; 47 emergency vehicles with custom sirens &bull; SADOT rollback flatbeds active &bull; 100 slots / 60k weight inventory &bull; Canadian laws &amp; realistic pricing &bull;&nbsp;</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ C. FREE IMPORTS BANNER ============ -->
+    <section aria-labelledby="imports-title" class="px-4 pt-12 sm:px-6">
+      <div class="reveal mx-auto max-w-6xl rounded-2xl border border-gold/40 bg-gradient-to-r from-gold/15 via-slate900 to-tac/10 p-6 shadow-xl sm:p-8">
+        <div class="flex flex-col items-start gap-4 md:flex-row md:items-center md:justify-between">
+          <div>
+            <h2 id="imports-title" class="font-display text-3xl font-bold uppercase text-ink sm:text-4xl">Custom MLOs, Addon Clothing &amp; Lore-Friendly Vehicles <span class="text-gold">— 100% Free to Import.</span></h2>
+            <p class="mt-2 max-w-3xl">Bring your crew, your business, or your story to Los Santos &amp; Blaine County without paying a dime—as long as it's 100% lore-friendly.</p>
+          </div>
+          <a href="https://discord.gg/JYqfQSqgw8" target="_blank" rel="noopener noreferrer" class="btn-gold shrink-0">Ask on Discord</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ D. ABOUT ============ -->
+    <section id="about" class="section">
+      <div class="mx-auto max-w-6xl">
+        <p class="eyebrow reveal">Public Information &bull; Server Philosophy</p>
+        <h2 class="h2 reveal">Built for stories, not wallets.</h2>
+        <div class="reveal grid gap-8 lg:grid-cols-2">
+          <p class="text-lg">Knightshift RP is built around <strong class="text-ink">Canadian laws and realistic pricing</strong>, set in a lore-friendly Los Santos &amp; Blaine County. We have a fully fleshed-out DOJ, EMS, Fire, and law enforcement (Police, County Sheriff, and State Police), plus a mechanic job where you can actually stance your cars. And the lights are officially on after our latest Mega Update. From the Vinewood Hills to Pillbox Hill, South and East LS to Sandy Shores and Paleto Bay, it's one connected county.</p>
+          <blockquote class="border-l-4 border-gold pl-5 text-lg italic text-ink">
+            "I could sit here and brag about all our 'unique features,' but we all know every other city owner does that too. We're about the stories you create, the friends you make, and the moments you experience."
+          </blockquote>
+        </div>
+
+        <dl class="mt-12 grid grid-cols-2 gap-4 lg:grid-cols-4">
+          <div class="card reveal text-center"><dt class="order-2 mt-1 text-sm text-silver">Civilian &amp; Emergency Jobs</dt><dd class="stat">23</dd></div>
+          <div class="card reveal text-center"><dt class="order-2 mt-1 text-sm text-silver">Open Lore-Friendly Gangs</dt><dd class="stat">13</dd></div>
+          <div class="card reveal text-center"><dt class="order-2 mt-1 text-sm text-silver">Emergency Fleet Vehicles</dt><dd class="stat">47</dd></div>
+          <div class="card reveal text-center"><dt class="order-2 mt-1 text-sm text-silver">Unique MLOs</dt><dd class="stat">37+</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ============ E. CAREERS (tabs) ============ -->
+    <section id="careers" class="section bg-slate900/60">
+      <div class="mx-auto max-w-6xl">
+        <p class="eyebrow reveal">SADOT / DOJ / Public Service Directory</p>
+        <h2 class="h2 reveal">Pick your shift.</h2>
+
+        <div role="tablist" aria-label="Career categories" class="reveal mb-8 inline-flex rounded-lg border border-steel bg-midnight p-1">
+          <button role="tab" id="tab-ems" aria-controls="panel-ems" aria-selected="true" class="tab">Emergency Services <span class="ml-1 text-xs opacity-80">(Hiring Now)</span></button>
+          <button role="tab" id="tab-civ" aria-controls="panel-civ" aria-selected="false" tabindex="-1" class="tab">Civilian Careers <span class="ml-1 text-xs opacity-80">(17 Roles)</span></button>
+        </div>
+
+        <!-- Emergency panel -->
+        <div role="tabpanel" id="panel-ems" aria-labelledby="tab-ems" class="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+          <p class="mono text-gold md:col-span-2 lg:col-span-3">LS &amp; BC Emergency Dispatch &bull; Recruitment</p>
+          <article class="card"><h3 class="h3">Los Santos Police Department <span class="chip">LSPD</span></h3>
+            <ul class="list"><li>City Patrol</li><li>Traffic Enforcement</li><li>Detective Bureau &amp; K9</li><li>Air Support</li></ul></article>
+          <article class="card"><h3 class="h3">Blaine County Sheriff's Office <span class="chip">BCSO</span></h3>
+            <ul class="list"><li>Rural &amp; Highway Patrol</li><li>Sandy Shores &amp; Paleto Bay</li><li>Search &amp; Rescue</li></ul></article>
+          <article class="card"><h3 class="h3">San Andreas State Police <span class="chip">SASP</span></h3>
+            <ul class="list"><li>Highway Interception</li><li>Commercial Enforcement</li><li>Tactical &amp; Air Support</li></ul></article>
+          <article class="card"><h3 class="h3">Emergency Medical Services <span class="chip">EMS</span></h3>
+            <ul class="list"><li>Pillbox Medical Center</li><li>Rapid Response Paramedics</li><li>Trauma Care</li><li>Medevac</li></ul>
+            <p class="note">Slower bleeding/illness tuned for balanced EMS RP.</p></article>
+          <article class="card"><h3 class="h3">Los Santos Fire Department <span class="chip">LSFD</span></h3>
+            <ul class="list"><li>Structural &amp; HAZMAT Response</li><li>Wildland Operations</li><li>Heavy Rescue &amp; Extrication</li></ul></article>
+          <article class="card"><h3 class="h3">Corrections / Prison</h3>
+            <ul class="list"><li>Institutional Security</li><li>Inmate Transport</li></ul></article>
+        </div>
+
+        <!-- Civilian panel -->
+        <div role="tabpanel" id="panel-civ" aria-labelledby="tab-civ" hidden class="grid gap-4 md:grid-cols-2">
+          <p class="mono text-gold md:col-span-2">Civilian Employment Registry &bull; 17 Listed Roles</p>
+          <article class="card"><h3 class="h3">Transport &amp; Logistics</h3>
+            <ul class="list"><li>Trucker</li><li>Taxi</li><li>Bus</li><li>Auto Dealership</li></ul></article>
+          <article class="card"><h3 class="h3">Trades &amp; Infrastructure</h3>
+            <ul class="list">
+              <li>Mechanic — includes full car stancing!</li>
+              <li>Tow / SADOT — working rollback flatbeds with custom horns &amp; lights</li>
+              <li>Roadworks</li>
+              <li>Snowplow / Sandy Shores Plow <span class="chip chip-warn">Sandy Shores plow held back for now</span></li>
+            </ul></article>
+          <article class="card"><h3 class="h3">Legal &amp; Civic</h3>
+            <ul class="list"><li>Judge</li><li>Lawyer</li><li>Banker</li><li>Reporter</li></ul></article>
+          <article class="card"><h3 class="h3">Commerce &amp; Services</h3>
+            <ul class="list"><li>Real Estate</li><li>Vineyard</li><li>Hotdog Vendor</li><li>Garbage</li><li>Unemployed</li></ul></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ F. GANGS ============ -->
+    <section id="gangs" class="section">
+      <div class="mx-auto max-w-6xl">
+        <p class="eyebrow reveal">Street Intelligence &amp; Territory Roster</p>
+        <h2 class="h2 reveal">Gangs Roster Open — Fill the Roster!</h2>
+        <div class="reveal mb-10 rounded-xl border border-tac/40 bg-tac/10 p-5">
+          <p><strong class="text-ink">Honest status:</strong> Gangs are not yet active in-city. We are actively recruiting crews to claim these 13 lore-friendly slots—and MLO imports are 100% free as long as they are lore-friendly.</p>
+        </div>
+        <div class="grid gap-4 md:grid-cols-2 lg:grid-cols-4">
+          <article class="card reveal"><h3 class="h3">South LS Street Gangs</h3>
+            <ul class="list"><li>Grove Street Families</li><li>Ballas</li><li>Varrios Los Aztecas</li></ul></article>
+          <article class="card reveal"><h3 class="h3">East LS &amp; Barrios</h3>
+            <ul class="list"><li>Los Santos Vagos</li><li>Marabunta Grande</li><li>Los Santos Triads</li></ul></article>
+          <article class="card reveal"><h3 class="h3">Crime Families &amp; Syndicates</h3>
+            <ul class="list"><li>Madrazo Cartel</li><li>Bonelli Mob</li><li>Duggan Crime Family</li></ul></article>
+          <article class="card reveal"><h3 class="h3">Mobs &amp; Motorcycle Clubs</h3>
+            <ul class="list"><li>Angels of Death MC</li><li>The Lost MC</li><li>Kkangpae</li><li>Armenian Mob</li></ul></article>
+        </div>
+        <div class="mt-8 text-center"><a href="https://discord.gg/JYqfQSqgw8" target="_blank" rel="noopener noreferrer" class="btn-gold">Claim Your Slot on Discord</a></div>
+      </div>
+    </section>
+
+    <!-- ============ G. SYSTEMS ============ -->
+    <section id="systems" class="section bg-slate900/60">
+      <div class="mx-auto max-w-6xl">
+        <p class="eyebrow reveal">Municipal &amp; Underworld Infrastructure</p>
+        <h2 class="h2 reveal">Made from the ground up.</h2>
+        <div class="grid gap-4 lg:grid-cols-3">
+          <article class="card reveal"><h3 class="h3">KS-DrugProcessing <span class="chip chip-warn">Live in Alpha</span></h3>
+            <p class="mb-3">4 full chains: Cocaine, Meth, Heroin &amp; LSD — no weed in this system.</p>
+            <ul class="list"><li>Field harvesting</li><li>Brick pressing</li><li>Store-bought supplies</li><li>Anti-scuff protection</li><li>Automatic ingredient recovery if a cook fails</li></ul></article>
+          <article class="card reveal"><h3 class="h3">In-House Roadworks Script</h3>
+            <p>A custom municipal road crew contract system built specifically for Knightshift RP.</p></article>
+          <article class="card reveal"><h3 class="h3">In-House Snowplow Script</h3>
+            <p>Dedicated plow mechanics and controls tailored for Blaine County weather operations.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ H. ECONOMY / FLEET & MAP ============ -->
+    <section id="fleet" class="section">
+      <div class="mx-auto max-w-6xl">
+        <p class="eyebrow reveal">Public Works &amp; Fleet Bulletin</p>
+        <h2 class="h2 reveal">What's new in the city.</h2>
+        <div class="grid gap-6 lg:grid-cols-2">
+          <article class="card reveal"><h3 class="h3">Economy &amp; Quality of Life</h3>
+            <ul class="list">
+              <li>125+ new food &amp; drink items across general stores and vending machines</li>
+              <li>Lowered, realistic Canadian-style pricing on food, fuel, cannabis, and mechanic parts</li>
+              <li>Doubled inventory capacity: <strong class="text-ink">100 Slots / 60k Weight</strong></li>
+              <li>Slower bleeding &amp; illness rates for fair EMS RP</li>
+              <li><strong class="text-ink">TGIANN Voice</strong> with dedicated job radio frequencies</li>
+            </ul></article>
+          <article class="card reveal"><h3 class="h3">Fleet &amp; Map Overhaul</h3>
+            <ul class="list">
+              <li><strong class="text-ink">37+ Unique MLOs</strong>, including a brand new town and the Fort Zancudo EVOC course</li>
+              <li><strong class="text-ink">6 road areas fixed</strong> &amp; a full citywide lighting overhaul</li>
+              <li><strong class="text-ink">47 emergency vehicles</strong> with custom sirens confirmed working across the fleet <span class="chip chip-warn">Emergency lighting currently being dialed in</span></li>
+              <li><strong class="text-ink">SADOT tow trucks</strong> with working rollback flatbeds, custom horns &amp; lights <span class="chip chip-warn">Actively tuning Pillbox spawns, garages &amp; flatbed positioning</span></li>
+            </ul></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ I. FOOTER ============ -->
+  <footer class="border-t border-steel bg-slate900">
+    <div class="mx-auto grid max-w-7xl gap-6 px-4 py-10 text-center sm:px-6 md:grid-cols-3 md:items-center md:text-left">
+      <div>
+        <p class="font-display text-2xl font-bold uppercase text-ink">Knightshift <span class="text-gold">RP</span></p>
+        <p class="mono mt-1">State of San Andreas &bull; Los Santos &amp; Blaine County</p>
+      </div>
+      <p class="text-center text-sm">Knightshift RP &mdash; Created under The Serenity Project in partnership with GuberX Gaming</p>
+      <div class="flex flex-col items-center gap-3 md:items-end">
+        <div class="flex flex-wrap justify-center gap-3">
+          <a href="https://cfx.re/join/gaq47kq" target="_blank" rel="noopener noreferrer" class="btn-outline">Connect</a>
+          <button type="button" data-copy-invite class="btn-outline">Copy Invite</button>
+          <a href="https://discord.gg/JYqfQSqgw8" target="_blank" rel="noopener noreferrer" class="btn-gold">Join Discord</a>
+        </div>
+        <p class="text-xs text-silver">&copy; 2026 Knightshift RP</p>
+      </div>
+    </div>
+    <p class="border-t border-steel px-4 py-4 text-center text-xs text-silver">Not affiliated with Rockstar Games or Take-Two Interactive. 100% Lore-Friendly Community Server.</p>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
