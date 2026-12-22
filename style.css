@@ -95,6 +95,36 @@ body::before {
   .toast { transition: none; }
 }
 
+/* ===== San Andreas civic portal + Bleeter touches ===== */
+.h2::after { content: ""; display: block; width: 4.5rem; height: 3px; margin-top: .6rem; background: var(--gold); }
+.card { border-top: 2px solid rgba(245,158,11,.5); }
+.seal { filter: drop-shadow(0 0 18px rgba(245,158,11,.25)); }
+
+.form-no { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: .68rem; letter-spacing: .12em; text-transform: uppercase; color: #FBBF24; }
+.tile { display: flex; flex-direction: column; gap: .25rem; height: 100%; padding: 1rem 1.1rem; text-align: left; background: rgba(17,24,39,.85); border: 1px solid #1F2937; border-left: 4px solid var(--gold); border-radius: .5rem; transition: transform .12s, border-color .12s, background .12s; }
+.tile strong { font-family: "Barlow Condensed", sans-serif; font-size: 1.35rem; text-transform: uppercase; color: #F9FAFB; line-height: 1.1; }
+.tile span:last-child { font-size: .85rem; color: #9CA3AF; }
+.tile:hover { background: #162033; border-color: var(--gold); transform: translateY(-2px); }
+.tile:active { transform: translateY(1px) scale(.98); }
+
+/* Rubber-stamp look */
+.stamp { display: inline-block; vertical-align: middle; margin-left: .6rem; padding: .05rem .6rem; border: 2px solid #FBBF24; color: #FBBF24; border-radius: .3rem; font-size: .9rem; letter-spacing: .18em; transform: rotate(-4deg); opacity: .9; }
+
+/* Bleeter feed */
+.bleet { display: flex; gap: .9rem; padding: 1.1rem; text-align: left; background: rgba(17,24,39,.9); border: 1px solid #1F2937; border-radius: .9rem; }
+.bleet-avatar { flex: none; display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 50%; background: #0B111A; border: 2px solid var(--gold); color: var(--gold); font-family: "Barlow Condensed", sans-serif; font-weight: 800; }
+.bleet-head { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin-bottom: .2rem; color: #F9FAFB; }
+.verified { font-size: .7rem; font-weight: 600; color: #93C5FD; border: 1px solid rgba(59,130,246,.5); border-radius: 999px; padding: 0 .45rem; }
+.tag { color: #60A5FA; font-weight: 500; }
+
+/* Lifeinvader-style profile */
+.profile { align-self: start; overflow: hidden; background: rgba(17,24,39,.9); border: 1px solid #1F2937; border-radius: .9rem; text-align: left; }
+.profile-cover { height: 5.5rem; background: linear-gradient(135deg, #1e3a8a, #0B111A 70%), #0B111A; }
+.profile-body { padding: 0 1.2rem 1.3rem; }
+.profile-avatar { width: 4.5rem; height: 4.5rem; margin-top: -2.25rem; margin-bottom: .6rem; font-size: 1.6rem; background: #0B111A; }
+
+@media (prefers-reduced-motion: reduce) { .tile { transition: none; } .stamp { transform: none; } }
+
 :focus-visible { outline: 3px solid #3B82F6; outline-offset: 2px; }
 
 /* Scroll reveal — only hidden when JS is running, so content is never lost */
