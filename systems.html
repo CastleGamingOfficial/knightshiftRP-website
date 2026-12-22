@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Built In-House Systems — Knightshift RP</title>
+  <meta name="description" content="Knightshift RP is a 100% lore-friendly public FiveM roleplay server set in Los Santos & Blaine County with Canadian laws and pricing. No pay-to-win. No VIP tiers.">
+  <meta name="theme-color" content="#0B111A">
+  <meta property="og:title" content="Knightshift RP — Real Roleplay. No Paywalls.">
+  <meta property="og:description" content="A 100% lore-friendly FiveM roleplay server. Free lore-friendly imports, Canadian laws & pricing.">
+  <meta property="og:type" content="website">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Tailwind via CDN (no build step needed) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            midnight: '#0B111A', slate900: '#111827', steel: '#1F2937',
+            gold: '#F59E0B', amber: '#D97706', tac: '#3B82F6', silver: '#9CA3AF',
+            ink: '#F9FAFB', body: '#D1D5DB'
+          },
+          fontFamily: {
+            display: ['"Barlow Condensed"', 'Oswald', 'sans-serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-midnight text-body font-sans antialiased">
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[100] focus:bg-gold focus:text-black focus:px-4 focus:py-2 focus:rounded">Skip to content</a>
+
+  <!-- ============ A. NAVIGATION ============ -->
+  <header class="fixed inset-x-0 top-0 z-50 border-b border-steel bg-midnight/80 backdrop-blur-md">
+    <!-- State portal strip -->
+    <div class="portal-strip border-b border-steel/70 bg-black/40">
+      <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-1 sm:px-6">
+        <p class="mono truncate">State of San Andreas &bull; Los Santos &amp; Blaine County<span class="hidden md:inline"> &bull; Public Access Portal</span></p>
+        <p class="mono flex shrink-0 items-center gap-2 text-emerald-300"><span class="pulse-dot" aria-hidden="true"></span><span><span class="hidden sm:inline">City Status: </span>Public &bull; No Paywalls</span></p>
+      </div>
+    </div>
+    <div class="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6">
+      <a href="index.html" class="flex items-center gap-2 font-display text-2xl font-bold uppercase tracking-wide text-ink">
+        <!-- Crest placeholder: swap for official logo SVG/PNG -->
+        <svg class="h-7 w-7 text-gold" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.2 8 11 4.6-1.8 8-6 8-11V5l-8-3Zm0 4 1.8 3.6 4 .6-2.9 2.8.7 4L12 15l-3.6 2 .7-4L6.2 10.2l4-.6L12 6Z"/></svg>
+        Knightshift <span class="text-gold">RP</span>
+      </a>
+
+      <nav aria-label="Primary" class="hidden lg:block">
+        <ul class="flex items-center gap-7 text-sm font-medium">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="index.html#about">About</a></li>
+          <li><a class="nav-link" href="careers.html">Careers</a></li>
+          <li><a class="nav-link" href="gangs.html">Gangs</a></li>
+          <li><a class="nav-link" href="systems.html">Systems</a></li>
+          <li><a class="nav-link" href="fleet.html">Fleet &amp; Map</a></li>
+          <li><a class="nav-link" href="bulletin.html">Bulletin</a></li>
+        </ul>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="https://cfx.re/join/gaq47kq" target="_blank" rel="noopener noreferrer" class="btn-outline hidden px-4 sm:inline-flex">Connect</a>
+        <button type="button" data-copy-invite class="btn-outline hidden px-4 xl:inline-flex">Copy Invite</button>
+        <a href="https://discord.gg/JYqfQSqgw8" target="_blank" rel="noopener noreferrer" class="btn-gold hidden sm:inline-flex">Join Discord</a>
+        <button id="menu-btn" class="lg:hidden rounded p-2 text-ink" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+          <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobile-menu" aria-label="Mobile" class="hidden border-t border-steel bg-midnight lg:hidden">
+      <ul class="flex flex-col gap-1 p-4 text-base font-medium">
+        <li><a class="block rounded px-3 py-2 hover:bg-steel" href="index.html">Home</a></li>
+        <li><a class="block rounded px-3 py-2 hover:bg-steel" href="index.html#about">About</a></li>
+        <li><a class="block rounded px-3 py-2 hover:bg-steel" href="careers.html">Careers</a></li>
+        <li><a class="block rounded px-3 py-2 hover:bg-steel" href="gangs.html">Gangs</a></li>
+        <li><a class="block rounded px-3 py-2 hover:bg-steel" href="systems.html">Systems</a></li>
+        <li><a class="block rounded px-3 py-2 hover:bg-steel" href="fleet.html">Fleet &amp; Map</a></li>
+        <li><a class="block rounded px-3 py-2 hover:bg-steel" href="bulletin.html">Bulletin</a></li>
+        <li><a href="https://cfx.re/join/gaq47kq" target="_blank" rel="noopener noreferrer" class="btn-outline mt-2 w-full">Connect to Server</a></li>
+        <li><a href="https://discord.gg/JYqfQSqgw8" target="_blank" rel="noopener noreferrer" class="btn-gold mt-2 w-full">Join Discord</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section id="systems" class="section page-top bg-slate900/60">
+      <div class="mx-auto max-w-6xl">
+        <p class="eyebrow reveal">Municipal &amp; Underworld Infrastructure</p>
+        <h2 class="h2 reveal">Made from the ground up.</h2>
+        <div class="grid gap-4 lg:grid-cols-3">
+          <article class="card reveal"><h3 class="h3">KS-DrugProcessing <span class="chip chip-warn">Live in Alpha</span></h3>
+            <p class="mb-3">4 full chains: Cocaine, Meth, Heroin &amp; LSD — no weed in this system.</p>
+            <ul class="list"><li>Field harvesting</li><li>Brick pressing</li><li>Store-bought supplies</li><li>Anti-scuff protection</li><li>Automatic ingredient recovery if a cook fails</li></ul></article>
+          <article class="card reveal"><h3 class="h3">In-House Roadworks Script</h3>
+            <p class="mb-3">A custom municipal road crew contract system built specifically for Knightshift RP.</p>
+            <ul class="list"><li>3 depots across the map</li><li>Grab truck, contract &amp; markers</li><li>Per-task pay + completion bonus</li><li>Clean despawn on shift end</li></ul></article>
+          <article class="card reveal"><h3 class="h3">In-House Snowplow Script</h3>
+            <p class="mb-3">Dedicated plow mechanics and controls tailored for Blaine County weather operations.</p>
+            <ul class="list"><li>Custom plow controls (/plowextras)</li><li>Multi-axis blade adjustments</li><li>Anti-hijack &amp; vehicle locks</li><li>Realistic snow clearance</li></ul></article>
+          <article class="card reveal lg:col-span-3"><h3 class="h3">Developer Promise</h3>
+            <ul class="list sm:grid-cols-2 lg:grid-cols-3"><li>Made from the ground up</li><li>Optimized, lag-free code</li><li>Active testing &amp; community feedback</li><li>Continuous in-house updates</li><li>Built for roleplay, not profit</li></ul></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ I. FOOTER ============ -->
+  <footer class="border-t border-steel bg-slate900">
+    <div class="mx-auto grid max-w-7xl gap-6 px-4 py-10 text-center sm:px-6 md:grid-cols-3 md:items-center md:text-left">
+      <div>
+        <p class="font-display text-2xl font-bold uppercase text-ink">Knightshift <span class="text-gold">RP</span></p>
+        <p class="mono mt-1">State of San Andreas &bull; Los Santos &amp; Blaine County</p>
+      </div>
+      <p class="text-center text-sm">Knightshift RP &mdash; Created under The Serenity Project in partnership with GuberX Gaming</p>
+      <div class="flex flex-col items-center gap-3 md:items-end">
+        <div class="flex flex-wrap justify-center gap-3">
+          <a href="https://cfx.re/join/gaq47kq" target="_blank" rel="noopener noreferrer" class="btn-outline">Connect</a>
+          <button type="button" data-copy-invite class="btn-outline">Copy Invite</button>
+          <a href="https://discord.gg/JYqfQSqgw8" target="_blank" rel="noopener noreferrer" class="btn-gold">Join Discord</a>
+        </div>
+        <p class="text-xs text-silver">&copy; 2026 Knightshift RP</p>
+      </div>
+    </div>
+    <p class="footer-bar mono"><span>Real Stories</span><span aria-hidden="true">&bull;</span><span>Strong Community</span><span aria-hidden="true">&bull;</span><span>Endless Possibilities</span></p>
+    <p class="border-t border-steel px-4 py-4 text-center text-xs text-silver">Not affiliated with Rockstar Games or Take-Two Interactive. 100% Lore-Friendly Community Server.</p>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

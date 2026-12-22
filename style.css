@@ -153,6 +153,20 @@ body::before {
 .footer-bar { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem 1.2rem; padding: .9rem 1rem; border-top: 1px solid var(--gold); background: #070b13; color: #D1D5DB; letter-spacing: .25em; }
 @media (prefers-reduced-motion: reduce) { .discord-banner { transition: none; } }
 
+/* Sub-pages: clear the fixed header */
+.section.page-top { padding-top: 9rem; }
+@media (min-width: 640px) { .section.page-top { padding-top: 10rem; } }
+
+/* Screenshot slots (drop JPGs into /assets with the filenames used in the HTML) */
+.photo-row { display: grid; gap: 1rem; grid-template-columns: 1fr; }
+@media (min-width: 768px) { .photo-row { grid-template-columns: repeat(3, 1fr); } }
+.photo { position: relative; margin: 0; overflow: hidden; border: 1px solid var(--gold); border-radius: .75rem; background: #0e1422; aspect-ratio: 16 / 9; }
+.photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.photo figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: .5rem .75rem; background: linear-gradient(0deg, rgba(0,0,0,.85), transparent); color: #F9FAFB; }
+.photo.missing { display: flex; align-items: center; justify-content: center; border-style: dashed; background: repeating-linear-gradient(45deg, #0e1422, #0e1422 12px, #111a2c 12px, #111a2c 24px); }
+.photo.missing img { display: none; }
+.photo.missing figcaption { position: static; background: none; text-align: center; color: #9CA3AF; }
+
 :focus-visible { outline: 3px solid #3B82F6; outline-offset: 2px; }
 
 /* Scroll reveal — only hidden when JS is running, so content is never lost */

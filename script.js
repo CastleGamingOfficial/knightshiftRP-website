@@ -51,15 +51,33 @@ if ('IntersectionObserver' in window) {
   reveals.forEach((el) => el.classList.add('visible'));
 }
 
-// ---- Highlight active nav link ----
-const links = document.querySelectorAll('header nav a.nav-link');
-const sections = [...links].map((l) => document.querySelector(l.getAttribute('href')));
-window.addEventListener('scroll', () => {
-  const y = window.scrollY + 120;
-  let current = 0;
-  sections.forEach((s, i) => { if (s && s.offsetTop <= y) current = i; });
-  links.forEach((l, i) => l.classList.toggle('active', i === current));
-}, { passive: true });
+// ---- Highlight active nav link (by page; scroll-spy for #about on home) ----
+const links = [...document.querySelectorAll('header nav a.nav-link')];
+const here = location.pathname.split('/').pop() || 'index.html';
+const pageLinks = links.filter((l) => !l.getAttribute('href').includes('#'));
+function markActive(link) {
+  links.forEach((l) => {
+    const on = l === link;
+    l.classList.toggle('active', on);
+    if (on) l.setAttribute('aria-current', 'page'); else l.removeAttribute('aria-current');
+  });
+}
+markActive(pageLinks.find((l) => l.getAttribute('href') === here) || links[0]);
+const aboutEl = document.getElementById('about');
+const aboutLink = links.find((l) => l.getAttribute('href') === 'index.html#about');
+if (aboutEl && aboutLink) {
+  const homeLink = links.find((l) => l.getAttribute('href') === 'index.html');
+  window.addEventListener('scroll', () => {
+    markActive(aboutEl.offsetTop <= window.scrollY + 120 ? aboutLink : homeLink);
+  }, { passive: true });
+}
+
+// ---- Screenshot slots: show a labelled placeholder until the image file exists ----
+document.querySelectorAll('.photo img').forEach((img) => {
+  const fail = () => img.closest('.photo').classList.add('missing');
+  img.addEventListener('error', fail);
+  if (img.complete && img.naturalWidth === 0) fail();
+});
 
 // ---- Copy Discord invite + toast ----
 const INVITE = 'https://discord.gg/JYqfQSqgw8';
