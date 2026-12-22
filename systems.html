@@ -21,12 +21,12 @@
       theme: {
         extend: {
           colors: {
-            midnight: '#0B111A', slate900: '#111827', steel: '#1F2937',
-            gold: '#F59E0B', amber: '#D97706', tac: '#3B82F6', silver: '#9CA3AF',
-            ink: '#F9FAFB', body: '#D1D5DB'
+            midnight: '#f5f5f1', slate900: '#ffffff', steel: '#d3d9dc',
+            gold: '#805214', amber: '#6b4512', tac: '#315f7d', silver: '#526471',
+            ink: '#142b3a', body: '#334754'
           },
           fontFamily: {
-            display: ['"Barlow Condensed"', 'Oswald', 'sans-serif'],
+            display: ['Georgia', 'serif'],
             sans: ['Inter', 'system-ui', 'sans-serif']
           }
         }
@@ -54,7 +54,7 @@
         Knightshift <span class="text-gold">RP</span>
       </a>
 
-      <nav aria-label="Primary" class="hidden lg:block">
+      <nav aria-label="Primary" class="hidden xl:block">
         <ul class="flex items-center gap-7 text-sm font-medium">
           <li><a class="nav-link" href="index.html">Home</a></li>
           <li><a class="nav-link" href="index.html#about">About</a></li>
@@ -71,13 +71,13 @@
         <a href="https://cfx.re/join/gaq47kq" target="_blank" rel="noopener noreferrer" class="btn-outline hidden px-4 sm:inline-flex">Connect</a>
         <button type="button" data-copy-invite class="btn-outline hidden px-4 xl:inline-flex">Copy Invite</button>
         <a href="https://discord.gg/JYqfQSqgw8" target="_blank" rel="noopener noreferrer" class="btn-gold hidden sm:inline-flex">Join Discord</a>
-        <button id="menu-btn" class="lg:hidden rounded p-2 text-ink" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <button id="menu-btn" class="xl:hidden rounded p-2 text-ink" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
           <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
         </button>
       </div>
     </div>
 
-    <nav id="mobile-menu" aria-label="Mobile" class="hidden border-t border-steel bg-midnight lg:hidden">
+    <nav id="mobile-menu" aria-label="Mobile" class="hidden border-t border-steel bg-midnight xl:hidden">
       <ul class="flex flex-col gap-1 p-4 text-base font-medium">
         <li><a class="block rounded px-3 py-2 hover:bg-steel" href="index.html">Home</a></li>
         <li><a class="block rounded px-3 py-2 hover:bg-steel" href="index.html#about">About</a></li>
@@ -97,7 +97,7 @@
     <section id="systems" class="section page-top bg-slate900/60">
       <div class="mx-auto max-w-6xl">
         <p class="eyebrow reveal">Municipal &amp; Underworld Infrastructure</p>
-        <h2 class="h2 reveal">Made from the ground up.</h2>
+        <h2 class="h2 reveal">Server systems</h2>
         <div class="grid gap-4 lg:grid-cols-3">
           <article class="card reveal"><h3 class="h3">KS-DrugProcessing <span class="chip chip-warn">Live in Alpha</span></h3>
             <p class="mb-3">4 full chains: Cocaine, Meth, Heroin &amp; LSD — no weed in this system.</p>
