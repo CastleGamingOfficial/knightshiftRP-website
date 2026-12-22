@@ -23,6 +23,8 @@ header .text-emerald-300 { color: #d9e2e5; }
 header .text-ink, header .nav-link { color: #f6f7f5; }
 header .text-gold { color: #e4c080; }
 header > div:nth-child(2) > a { white-space: nowrap; font-family: Georgia, serif; text-transform: none; }
+.brand-logo, .intro-logo { object-fit: cover; object-position: center; border-radius: 50%; }
+.brand-logo { width: 2rem; height: 2rem; flex: none; }
 header nav[aria-label="Primary"] ul { gap: 1.1rem; }
 .nav-link { display: inline-block; padding: .5rem 0; border-bottom: 2px solid transparent; white-space: nowrap; }
 .nav-link:hover, .nav-link.active { border-color: #e4c080; color: #fff; }
@@ -139,6 +141,7 @@ header .btn-gold.hidden, header .btn-outline.hidden { display: none; }
 .portal-intro h1 { max-width: 15ch; font: 700 clamp(2.7rem, 5vw, 4.5rem)/1.05 Georgia, serif; letter-spacing: -.035em; color: #142b3a; }
 .portal-intro .intro-copy { max-width: 40rem; font-size: 1.1rem; }
 .portal-intro .intro-aside { border-top: 3px solid #b08a4a; background: #fff; padding: 1.4rem; }
+.intro-logo { display: block; width: min(100%, 12rem); height: auto; aspect-ratio: 1; margin: 0 auto 1rem; }
 .portal-intro .intro-aside h2 { font: 700 1.25rem Georgia, serif; color: #142b3a; }
 .portal-intro .intro-aside a { color: #075d80; text-decoration: underline; text-underline-offset: .2em; }
 @media (min-width: 640px) { .portal-intro { padding: 11rem 1.5rem 4.5rem; } }
