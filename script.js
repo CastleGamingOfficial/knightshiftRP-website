@@ -62,7 +62,7 @@ function markActive(link) {
     if (on) l.setAttribute('aria-current', 'page'); else l.removeAttribute('aria-current');
   });
 }
-markActive(pageLinks.find((l) => l.getAttribute('href') === (here === 'laws.html' ? 'procedures.html' : here)) || links[0]);
+markActive(pageLinks.find((l) => l.getAttribute('href') === here) || links[0]);
 const aboutEl = document.getElementById('about');
 const aboutLink = links.find((l) => l.getAttribute('href') === 'index.html#about');
 if (aboutEl && aboutLink) {
