@@ -6,7 +6,7 @@
   <script src="theme.js"></script>
   <title>Bulletin — Knightshift RP</title>
   <meta name="description" content="Knightshift RP is a 100% lore-friendly public FiveM roleplay server set in Los Santos & Blaine County with Canadian laws and pricing. No pay-to-win. No VIP tiers.">
-  <meta name="theme-color" content="#0B111A">
+  <meta name="theme-color" content="#080808">
   <meta property="og:title" content="Knightshift RP — Real Roleplay. No Paywalls.">
   <meta property="og:description" content="A 100% lore-friendly FiveM roleplay server. Free lore-friendly imports, Canadian laws & pricing.">
   <meta property="og:type" content="website">
@@ -22,9 +22,9 @@
       theme: {
         extend: {
           colors: {
-            midnight: '#f5f5f1', slate900: '#ffffff', steel: '#d3d9dc',
-            gold: '#805214', amber: '#6b4512', tac: '#315f7d', silver: '#526471',
-            ink: '#142b3a', body: '#334754'
+            midnight: '#f5f5f5', slate900: '#ffffff', steel: '#d4d4d4',
+            gold: '#8b6719', amber: '#8d151c', tac: '#a51e26', silver: '#555555',
+            ink: '#171717', body: '#303030'
           },
           fontFamily: {
             display: ['Georgia', 'serif'],
@@ -50,7 +50,7 @@
     </div>
     <div class="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6">
       <a href="index.html" class="flex items-center gap-2 font-display text-2xl font-bold uppercase tracking-wide text-ink">
-        <img class="brand-logo" src="assets/knightshift-logo.jpg" alt="" width="32" height="32">
+        <img class="brand-logo" src="assets/knightshift-logo.png" alt="" width="32" height="32">
         Knightshift <span class="text-gold">RP</span>
       </a>
 
@@ -147,45 +147,65 @@
       <div class="mx-auto max-w-6xl">
         <p class="eyebrow">Built in-house &bull; Release history</p>
         <h2 id="script-updates-title" class="h2">In-house script updates</h2>
-        <p class="mb-6 max-w-3xl">The release history of Knightshift's roadworks and snowplow scripts, starting with their original releases. Releases describe the scripts; availability on the live server may differ.</p>
+        <p class="mb-6 max-w-3xl">Release notes for Knightshift's in-house scripts. The public roadworks and snowplow changelogs cover releases through v1.2.2; suite v2.0 notes follow. Releases describe the scripts; live availability may differ.</p>
         <ol class="grid gap-4">
           <li class="bleet">
             <div class="bleet-avatar" aria-hidden="true">KS</div>
-            <div><h3 class="bleet-head"><strong>Original releases &bull; v0.1</strong></h3>
-              <p><strong>Roadworks:</strong> A duty-based job with depots, vehicles, repair contracts, task markers and payments. <strong>Snowplow:</strong> A plowing job with depots, routes, road patrol, plow controls and payments.</p></div>
+            <div><h3 class="bleet-head"><strong>Initial releases &bull; v0.1</strong></h3>
+              <p><strong>Roadworks:</strong> Added a duty-based job with depots, vehicles, Pothole Repair, Road Marking and Barrier Repair contracts, task markers, a HUD, and bank payments with completion bonuses. <strong>Snowplow:</strong> Added depots, vehicle selection, assigned routes, statewide road patrol, raise/lower/angle plow controls, a HUD, and bank payments with a weather bonus.</p></div>
           </li>
           <li class="bleet">
             <div class="bleet-avatar" aria-hidden="true">KS</div>
-            <div><h3 class="bleet-head"><strong>Routes and bookings &bull; v0.2</strong></h3>
-              <p>Depot locations were updated. Snowplow gained more routes and business plow bookings.</p></div>
+            <div><h3 class="bleet-head"><strong>Depots, routes and bookings &bull; v0.2</strong></h3>
+              <p><strong>Roadworks:</strong> Moved depot starts to avoid overlap with snowplow and added a Grapeseed depot/area. <strong>Snowplow:</strong> Added routes and business plow bookings with escrowed payments, operator assignment, lot coverage, cancellation, expiry refunds, and updated Sandy Shores and Grapeseed depots.</p></div>
           </li>
           <li class="bleet">
             <div class="bleet-avatar" aria-hidden="true">KS</div>
             <div><h3 class="bleet-head"><strong>First public releases &bull; v0.3</strong> <time datetime="2026-12-19">December 19, 2026</time></h3>
-              <p>Roadworks and snowplow were released publicly. Snowplow added ATV sidewalk plowing, sectors that can be cleared in any order, and experimental minimap route highlights.</p></div>
+              <p>Both standalone resources were released publicly. <strong>Roadworks:</strong> No functional changes; version aligned with the snowplow update. <strong>Snowplow:</strong> Added an ATV-only Legion Square sidewalk route with lower speed, driver-seat, and server-side checks; the ATV cannot be used for road routes, patrol, or bookings. Added configurable experimental minimap highlights for uncleared route sectors, the ability to clear sectors in any order, mocked tests, and expanded documentation. Highlights disappear when a sector is accepted; they do not set a GPS waypoint or draw on the road.</p></div>
           </li>
           <li class="bleet">
             <div class="bleet-avatar" aria-hidden="true">KS</div>
             <div><h3 class="bleet-head"><strong>French language support &bull; v0.3.1</strong></h3>
-              <p>Both scripts received French locales. Snowplow's covers its menus, notifications, HUD, bookings and webhook text; roadworks has partial translations.</p></div>
+              <p><strong>Roadworks:</strong> Added a French locale for the three UI strings using the locale system; server-side error messages remain in English. <strong>Snowplow:</strong> Added a French locale covering menus, notifications, HUD, bookings, and webhook text.</p></div>
           </li>
           <li class="bleet">
             <div class="bleet-avatar" aria-hidden="true">KS</div>
-            <div><h3 class="bleet-head"><strong>Roadworks props &bull; v1.0</strong></h3>
-              <p>Roadworks gained a job-restricted props menu for placing and removing cones, barriers, signs, lights and equipment. Both scripts added version and update checks.</p></div>
+            <div><h3 class="bleet-head"><strong>Props and version checks &bull; v1.0.0</strong></h3>
+              <p><strong>Roadworks:</strong> Added the job-restricted <code>/roadworks</code> props menu for placing and removing cones, barriers, signs, lights, and equipment, with ghost previews, server-spawned props, server validation for limits/distance/rate, and pickup/removal rules. Added configurable prop settings, English/French menu strings, and the <code>ks_roadworks_version</code> console command. <strong>Snowplow:</strong> Added the <code>ks_snowplow_version</code> console command and configurable public-release update checks.</p></div>
           </li>
           <li class="bleet">
             <div class="bleet-avatar" aria-hidden="true">KS</div>
-            <div><h3 class="bleet-head"><strong>Work vehicle speed limits &bull; v1.1–v1.1.1</strong></h3>
-              <p>Configurable speed limits were added to job vehicles. The public v1.1.1 releases changed the default limits to 45 mph on highways and 25 mph on other roads.</p></div>
+            <div><h3 class="bleet-head"><strong>Configurable work-vehicle speed limits &bull; v1.1.0</strong></h3>
+              <p>Both scripts added configurable speed locks for their work vehicles: 75 km/h on highways/freeways and 35 km/h on city streets. The configuration supports highway street patterns, exact street lists, extra vehicle models, and an enable switch.</p></div>
           </li>
           <li class="bleet">
             <div class="bleet-avatar" aria-hidden="true">KS</div>
-            <div><h3 class="bleet-head"><strong>Management and improvements &bull; v1.2.0–v1.2.2</strong></h3>
-              <p>Both scripts gained boss menus, locker rooms and job garages, alongside rebalanced payouts and speed-limit fixes. Snowplow also gained a fallback for unavailable minimap road highlights.</p></div>
+            <div><h3 class="bleet-head"><strong>Miles-per-hour speed limits &bull; v1.1.1</strong></h3>
+              <p>Both scripts changed the default speed-limit unit to mph: 45 mph on highways and 25 mph on other roads. Configure <code>Config.SpeedLimit.unit</code> as <code>kmh</code> to use kilometres per hour instead.</p></div>
+          </li>
+          <li class="bleet">
+            <div class="bleet-avatar" aria-hidden="true">KS</div>
+            <div><h3 class="bleet-head"><strong>Job management locations &bull; v1.2.0</strong></h3>
+              <p>Both scripts added boss menus for hiring nearby players and firing employees, locker rooms with personal or shared <code>ox_inventory</code> stashes, and job garages for configured vehicles. The three locations are configurable, with English and French strings.</p></div>
+          </li>
+          <li class="bleet">
+            <div class="bleet-avatar" aria-hidden="true">KS</div>
+            <div><h3 class="bleet-head"><strong>Payout and speed-lock improvements &bull; v1.2.1</strong></h3>
+              <p><strong>Roadworks:</strong> Rebalanced contract pay to roughly one-seventh of its previous values (for example, $150 per pothole task and a $300 completion bonus). Fixed the speed lock so downhill travel and boosts cannot exceed the cap. <strong>Snowplow:</strong> Rebalanced route-section pay to $30–45 with $200–300 bonuses, patrol paychecks to $80–120 with $120–200 bonuses, bail to $250, and bookings to $100–3,000. Fixed speed-limit enforcement and added a minimap fallback circle when a route road segment is not available, upgrading to the road highlight when it becomes available.</p></div>
+          </li>
+          <li class="bleet">
+            <div class="bleet-avatar" aria-hidden="true">KS</div>
+            <div><h3 class="bleet-head"><strong>Speed-limit unit setting &bull; v1.2.2</strong></h3>
+              <p>Both scripts use mph by default for speed-limit settings: 45 mph on highways and 25 mph elsewhere. Set <code>Config.SpeedLimit.unit</code> to <code>kmh</code> to use kilometres per hour instead.</p></div>
+          </li>
+          <li class="bleet">
+            <div class="bleet-avatar" aria-hidden="true">KS</div>
+            <div><h3 class="bleet-head"><strong>Knightshift scripting suite &bull; v2.0</strong> <time datetime="2026-12-25">December 25, 2026</time></h3>
+              <p>The suite standardized its included resource package versions at 2.0 and introduced a shared core for resource startup, schema setup, and versioned migrations. Major additions span 60-level roadworks and snowplow progression, player-run work companies, fishing and charter businesses, drug processing, player-managed stores, civilian traffic AI, command auditing, and amusement-park operations. These are package and release notes; live server availability may differ.</p></div>
           </li>
         </ol>
-        <p class="mt-6">See the public changelogs for full details: <a class="text-gold underline underline-offset-4" href="https://github.com/CastleGamingOfficial/ks_roadworks/blob/main/CHANGELOGS.md" target="_blank" rel="noopener noreferrer">Roadworks</a> &bull; <a class="text-gold underline underline-offset-4" href="https://github.com/CastleGamingOfficial/ks_snowplow/blob/main/CHANGELOGS.md" target="_blank" rel="noopener noreferrer">Snowplow</a>.</p>
+        <p class="mt-6">See the <a class="text-gold underline underline-offset-4" href="https://github.com/CastleGamingOfficial/KnightshiftPublicScripts/blob/main/ks_roadworks/CHANGELOGS.md" target="_blank" rel="noopener noreferrer">Roadworks changelog</a> and <a class="text-gold underline underline-offset-4" href="https://github.com/CastleGamingOfficial/KnightshiftPublicScripts/blob/main/ks_snowplow/CHANGELOGS.md" target="_blank" rel="noopener noreferrer">Snowplow changelog</a> in the public scripts repository for complete details.</p>
       </div>
     </section>
 
