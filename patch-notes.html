@@ -102,6 +102,24 @@
         <h1 id="script-updates-title" class="h2">Script patch notes</h1>
         <p class="mb-6 max-w-3xl">Updates and release history for Knightshift's scripts. Notes describe the scripts; availability depends on the version installed and server configuration. <a class="text-gold underline underline-offset-4" href="systems.html">See how the systems work</a> or return to the <a class="text-gold underline underline-offset-4" href="bulletin.html">community bulletin</a>.</p>
         <!-- Add future script updates here, newest first; keep the earlier release history below. -->
+        <article class="bleet mb-6" id="amusement-welcome-v21">
+          <div class="bleet-avatar" aria-hidden="true">KS</div>
+          <div><h2 class="bleet-head"><strong>Amusement v2.1 &bull; Park welcomes</strong></h2>
+            <p class="mt-3">Players entering Luna Park or Wonderland see a centered welcome for five seconds, once per visit. Park boundaries and timing are configurable; the approximate boundaries need live-map validation. Ticketing and rides are unchanged.</p>
+          </div>
+        </article>
+        <article class="bleet mb-6" id="traffic-crash-pursuits-v25">
+          <div class="bleet-avatar" aria-hidden="true">KS</div>
+          <div><h2 class="bleet-head"><strong>Traffic AI v2.5 &bull; Crash escapes and highway pursuits</strong></h2>
+            <ul class="list mt-3">
+              <li><strong>Crash escapes:</strong> After a detected crash, NPC racers may drive away if the car still works or attempt to leave and run. Detection and GTA pathing are not guaranteed.</li>
+              <li><strong>Police response:</strong> Pursuing officers retarget the spawned NPC and can follow on foot. The script attempts a response if no officers were already pursuing; on-foot following does not implement an arrest.</li>
+              <li><strong>Highways:</strong> Pursuits default to five units drawn from configurable LSPD, sheriff and state-police pools, with attempted reinforcements if an existing pursuit reaches a named highway. The default state officer uses an unmarked vanilla car, not a marked state-police livery.</li>
+              <li><strong>Limits:</strong> Race actor reservations account for the larger pursuit. Model availability, road clearance, streaming and network control can delay or prevent a response. Players are not selected as scripted pursuit targets.</li>
+            </ul>
+            <p class="mt-3">Deploy the updated traffic resource and validate crashes, pursuit behavior and cleanup on the live FiveM server.</p>
+          </div>
+        </article>
         <article class="bleet mb-6" id="npc-organized-crime-v12">
           <div class="bleet-avatar" aria-hidden="true">KS</div>
           <div><h2 class="bleet-head"><strong>NPC Life v1.2.0 &bull; Organized-crime encounters</strong></h2>
