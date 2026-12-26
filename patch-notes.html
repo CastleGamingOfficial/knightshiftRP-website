@@ -102,6 +102,21 @@
         <h1 id="script-updates-title" class="h2">Script patch notes</h1>
         <p class="mb-6 max-w-3xl">Updates and release history for Knightshift's scripts. Notes describe the scripts; availability depends on the version installed and server configuration. <a class="text-gold underline underline-offset-4" href="systems.html">See how the systems work</a> or return to the <a class="text-gold underline underline-offset-4" href="bulletin.html">community bulletin</a>.</p>
         <!-- Add future script updates here, newest first; keep the earlier release history below. -->
+        <article class="bleet mb-6" id="ambient-world-update">
+          <div class="bleet-avatar" aria-hidden="true">KS</div>
+          <div><h2 class="bleet-head"><strong>Ambient world &bull; NPC Life v1.1.0 and Traffic AI v2.3</strong></h2>
+            <ul class="list mt-3">
+              <li><strong>Everyday activity:</strong> Configurable outdoor scenes use location, game-hour and weather rules for city, rural and community routines.</li>
+              <li><strong>Protests and pickets:</strong> Mostly peaceful vanilla NPC scenes, with rare, bounded NPC-only unrest. Players are not selected as scripted combat targets, but may be caught in crossfire.</li>
+              <li><strong>Car meets:</strong> NPC displays are naturally discoverable; spectators do not need to register. Model-aware vanilla customization creates variety, and late-night race requests remain subject to server chance, cooldown and pack limits.</li>
+              <li><strong>Race limitations:</strong> The night gate uses a validated client-reported GTA hour, which a modified client can misreport. A successful transition ends the display and spawns a separate race pack; the displayed cars do not drive out as racers.</li>
+              <li><strong>Lightweight coordination:</strong> Optional shared actor reservations coordinate NPC Life and Traffic AI without adding a hard dependency. Streaming, ownership migration and GTA-released actors mean this is not a hard cap on every world entity.</li>
+              <li><strong>Natural preparation:</strong> Scene spawning checks nearby players and local visibility, and cleanup avoids visible removals where possible. These safeguards cannot see every player's camera.</li>
+              <li><strong>Amusement parks:</strong> Existing visitors and visual ride queues benefit from the ambient lifecycle changes. NPCs still do not board rides or pay admission; player admission is unchanged.</li>
+            </ul>
+            <p class="mt-3"><strong>Published for live-server testing:</strong> GitHub updates must be deployed to the FiveM server before they are visible in game. Scene locations, animations, road paths, multiplayer ownership and performance still require in-game validation. Ordinary traffic customization is disabled unless a trusted NPC-ownership integration is configured.</p>
+          </div>
+        </article>
         <article class="bleet mb-6" id="npc-life-v1">
           <div class="bleet-avatar" aria-hidden="true">KS</div>
           <div><h2 class="bleet-head"><strong>NPC Life v1.0 &bull; Ambient city and park activity</strong></h2>
