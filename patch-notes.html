@@ -102,6 +102,19 @@
         <h1 id="script-updates-title" class="h2">Script patch notes</h1>
         <p class="mb-6 max-w-3xl">Updates and release history for Knightshift's scripts. Notes describe the scripts; availability depends on the version installed and server configuration. <a class="text-gold underline underline-offset-4" href="systems.html">See how the systems work</a> or return to the <a class="text-gold underline underline-offset-4" href="bulletin.html">community bulletin</a>.</p>
         <!-- Add future script updates here, newest first; keep the earlier release history below. -->
+        <article class="bleet mb-6" id="street-race-update">
+          <div class="bleet-avatar" aria-hidden="true">KS</div>
+          <div><h2 class="bleet-head"><strong>Traffic AI &bull; Street-race pursuits</strong></h2>
+            <ul class="list mt-3">
+              <li><strong>Street-race packs:</strong> Two NPC racers in vanilla cars can appear as an ambient road event. Some packs begin with one or two NPC police cruisers already pursuing them with sirens on.</li>
+              <li><strong>When and where:</strong> Pursuit odds are configurable and increase at night, on named highways and freeways, and in configured coastal and industrial zones. Races are skipped near Legion Square and in locally congested areas by default.</li>
+              <li><strong>Emergency vehicles:</strong> Pursuit units use the configured police pursuit pool, with vanilla patrol cars as fallbacks. Existing civilian emergency-yielding and lane-gap checks apply to sirens and nearby vehicles; game AI and local conditions still affect the result.</li>
+              <li><strong>Limits and cleanup:</strong> Packs share the existing event limit, with at most two race packs and two pursuing cruisers per pack. Events end after their configured duration or when no player is nearby; cleanup protects player-occupied vehicles and retries when network control is unavailable.</li>
+              <li><strong>Server controls:</strong> Operators can configure overall civilian vehicle density and use a restricted status command to see active race packs and pursuits. OneSync and compatible network entity-creation settings are required for races.</li>
+            </ul>
+            <p class="mt-3">Traffic checks only see locally available vehicles and cannot guarantee collision-free behaviour. This update requires deployment to the server.</p>
+          </div>
+        </article>
         <article class="bleet mb-6" id="v2-1">
           <div class="bleet-avatar" aria-hidden="true">KS</div>
           <div><h2 class="bleet-head"><strong>Traffic and snowplow update &bull; v2.1</strong></h2>
