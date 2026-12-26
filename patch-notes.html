@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="theme.js"></script>
+  <title>Patch Notes — Knightshift RP</title>
+  <meta name="description" content="Knightshift RP script patch notes and release history.">
+  <meta name="theme-color" content="#080808">
+  <meta property="og:title" content="Knightshift RP — Real Roleplay. No Paywalls.">
+  <meta property="og:description" content="A 100% lore-friendly FiveM roleplay server. Free lore-friendly imports, Canadian laws & pricing.">
+  <meta property="og:type" content="website">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Tailwind via CDN (no build step needed) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            midnight: '#f5f5f5', slate900: '#ffffff', steel: '#d4d4d4',
+            gold: '#8b6719', amber: '#8d151c', tac: '#a51e26', silver: '#555555',
+            ink: '#171717', body: '#303030'
+          },
+          fontFamily: {
+            display: ['Georgia', 'serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="style.css?v=3">
+</head>
+<body class="bg-midnight text-body font-sans antialiased">
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[100] focus:bg-gold focus:text-black focus:px-4 focus:py-2 focus:rounded">Skip to content</a>
+
+  <!-- ============ A. NAVIGATION ============ -->
+  <header class="fixed inset-x-0 top-0 z-50 border-b border-steel bg-midnight/80 backdrop-blur-md">
+    <!-- State portal strip -->
+    <div class="portal-strip border-b border-steel/70 bg-black/40">
+      <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-1 sm:px-6">
+        <p class="mono truncate">State of San Andreas &bull; Los Santos &amp; Blaine County<span class="hidden md:inline"> &bull; Public Access Portal</span></p>
+        <p class="mono flex shrink-0 items-center gap-2 text-emerald-300"><span class="pulse-dot" aria-hidden="true"></span><span><span class="hidden sm:inline">City Status: </span>Public &bull; No Paywalls</span></p>
+      </div>
+    </div>
+    <div class="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6">
+      <a href="index.html" class="flex items-center gap-2 font-display text-2xl font-bold uppercase tracking-wide text-ink">
+        <img class="brand-logo" src="assets/knightshift-logo.png" alt="" width="32" height="32">
+        Knightshift <span class="text-gold">RP</span>
+      </a>
+
+      <nav aria-label="Primary" class="hidden xl:block">
+        <ul class="flex items-center gap-7 text-sm font-medium">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="index.html#about">About</a></li>
+          <li><a class="nav-link" href="careers.html">Careers</a></li>
+          <li><a class="nav-link" href="gangs.html">Gangs</a></li>
+          <li><a class="nav-link" href="systems.html">Systems</a></li>
+          <li><a class="nav-link" href="fleet.html">Fleet &amp; Map</a></li>
+          <li><a class="nav-link" href="patch-notes.html">Patch Notes</a></li>
+          <li><a class="nav-link" href="procedures.html">SOPs &amp; Rules</a></li>
+          <li><a class="nav-link" href="laws.html">City Laws</a></li>
+        </ul>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="https://cfx.re/join/gaq47kq" target="_blank" rel="noopener noreferrer" class="btn-outline hidden px-4 sm:inline-flex">Connect</a>
+        <button type="button" data-copy-invite class="btn-outline hidden px-4 xl:inline-flex">Copy Invite</button>
+        <a href="https://discord.gg/JYqfQSqgw8" target="_blank" rel="noopener noreferrer" class="btn-gold hidden sm:inline-flex">Join Discord</a>
+        <button id="menu-btn" class="xl:hidden rounded p-2 text-ink" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+          <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobile-menu" aria-label="Mobile" class="hidden border-t border-steel bg-midnight xl:hidden">
+      <ul class="flex flex-col gap-1 p-4 text-base font-medium">
+        <li><a class="block rounded px-3 py-2 hover:bg-steel" href="index.html">Home</a></li>
+        <li><a class="block rounded px-3 py-2 hover:bg-steel" href="index.html#about">About</a></li>
+        <li><a class="block rounded px-3 py-2 hover:bg-steel" href="careers.html">Careers</a></li>
+        <li><a class="block rounded px-3 py-2 hover:bg-steel" href="gangs.html">Gangs</a></li>
+        <li><a class="block rounded px-3 py-2 hover:bg-steel" href="systems.html">Systems</a></li>
+        <li><a class="block rounded px-3 py-2 hover:bg-steel" href="fleet.html">Fleet &amp; Map</a></li>
+        <li><a class="block rounded px-3 py-2 hover:bg-steel" href="patch-notes.html">Patch Notes</a></li>
+        <li><a class="block rounded px-3 py-2 hover:bg-steel" href="procedures.html">SOPs &amp; Rules</a></li>
+        <li><a class="block rounded px-3 py-2 hover:bg-steel" href="laws.html">City Laws</a></li>
+        <li><a href="https://cfx.re/join/gaq47kq" target="_blank" rel="noopener noreferrer" class="btn-outline mt-2 w-full">Connect to Server</a></li>
+        <li><a href="https://discord.gg/JYqfQSqgw8" target="_blank" rel="noopener noreferrer" class="btn-gold mt-2 w-full">Join Discord</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section id="script-updates" class="section page-top bg-slate900/60" aria-labelledby="script-updates-title">
+      <div class="mx-auto max-w-6xl">
+        <p class="eyebrow">Built in-house &bull; Release history</p>
+        <h1 id="script-updates-title" class="h2">Script patch notes</h1>
+        <p class="mb-6 max-w-3xl">Updates and release history for Knightshift's scripts. Notes describe the scripts; availability depends on the version installed and server configuration. <a class="text-gold underline underline-offset-4" href="systems.html">See how the systems work</a> or return to the <a class="text-gold underline underline-offset-4" href="bulletin.html">community bulletin</a>.</p>
+        <!-- Add future script updates here, newest first; keep the earlier release history below. -->
+        <article class="bleet mb-6" id="v2-1">
+          <div class="bleet-avatar" aria-hidden="true">KS</div>
+          <div><h2 class="bleet-head"><strong>Traffic and snowplow update &bull; v2.1</strong></h2>
+            <p>Traffic AI and snowplow resources are now version 2.1; other resource versions remain at 2.0.</p>
+            <ul class="list mt-3">
+              <li><strong>Emergency response:</strong> Civilian drivers react to siren-on emergency vehicles travelling in the same direction. They slow down and attempt to move into an adjacent same-direction lane only after road, collision and traffic-gap checks.</li>
+              <li><strong>Safer filtering:</strong> The checks consider vehicles ahead and behind and their projected movement. A blocked gap is retried rather than forcing an immediate lane change. Other scripted lane changes pause near an active emergency vehicle and resume after a clear interval.</li>
+              <li><strong>No clear lane:</strong> When an emergency vehicle is ahead in the same lane, traffic progressively slows and stops behind it if no lane is verified clear. If the emergency vehicle is behind, drivers without a verified lane continue slowly rather than stopping in its path.</li>
+              <li><strong>Traffic signals:</strong> Controlled drivers obey the game's existing signals by default. Signal placement and timing remain controlled by the game and other installed resources.</li>
+              <li><strong>Roadside events:</strong> Random NPC speeders, police pursuits and road-rage incidents add activity to the roads. Road rage uses aggressive following and horns, not scripted fights.</li>
+              <li><strong>Emergency traffic:</strong> Ambient police, fire and EMS road vehicles and pursuit vehicles can use configured add-on models; when a selected model is unavailable, the event uses a vanilla equivalent. Boats and helicopters are not spawned by this system.</li>
+              <li><strong>Legion Square sidewalk contract:</strong> The ATV route now has four checkpoints near the square's corners. Clear all four, in any order, at the required speed before returning to a depot. Checkpoints show progress; the script does not remove game snow.</li>
+            </ul>
+            <p class="mt-3"><strong>Limits:</strong> Lane checks use currently available road and vehicle data; they do not reserve gaps or coordinate alternating merge turns. Traffic behaviour depends on game AI and conditions. The sidewalk positions are approximate and may differ on custom maps.</p>
+          </div>
+        </article>
+        <h2 class="h3 mb-4">Previous updates</h2>
+        <ol class="grid gap-4">
+          <li class="bleet">
+            <div class="bleet-avatar" aria-hidden="true">KS</div>
+            <div><h3 class="bleet-head"><strong>Initial releases &bull; v0.1</strong></h3>
+              <p><strong>Roadworks:</strong> Added a duty-based job with depots, vehicles, Pothole Repair, Road Marking and Barrier Repair contracts, task markers, a HUD, and bank payments with completion bonuses. <strong>Snowplow:</strong> Added depots, vehicle selection, assigned routes, statewide road patrol, raise/lower/angle plow controls, a HUD, and bank payments with a weather bonus.</p></div>
+          </li>
+          <li class="bleet">
+            <div class="bleet-avatar" aria-hidden="true">KS</div>
+            <div><h3 class="bleet-head"><strong>Depots, routes and bookings &bull; v0.2</strong></h3>
+              <p><strong>Roadworks:</strong> Moved depot starts to avoid overlap with snowplow and added a Grapeseed depot/area. <strong>Snowplow:</strong> Added routes and business plow bookings with escrowed payments, operator assignment, lot coverage, cancellation, expiry refunds, and updated Sandy Shores and Grapeseed depots.</p></div>
+          </li>
+          <li class="bleet">
+            <div class="bleet-avatar" aria-hidden="true">KS</div>
+            <div><h3 class="bleet-head"><strong>First public releases &bull; v0.3</strong> <time datetime="2026-12-19">December 19, 2026</time></h3>
+              <p>Both standalone resources were released publicly. <strong>Roadworks:</strong> No functional changes; version aligned with the snowplow update. <strong>Snowplow:</strong> Added an ATV-only Legion Square sidewalk route with lower speed, driver-seat, and server-side checks; the ATV cannot be used for road routes, patrol, or bookings. Added configurable minimap highlights for uncleared route sectors and the ability to clear sectors in any order. Highlights disappear when a sector is accepted; they do not set a GPS waypoint or draw on the road.</p></div>
+          </li>
+          <li class="bleet">
+            <div class="bleet-avatar" aria-hidden="true">KS</div>
+            <div><h3 class="bleet-head"><strong>French language support &bull; v0.3.1</strong></h3>
+              <p><strong>Roadworks:</strong> Added a French locale for the three UI strings using the locale system; server-side error messages remain in English. <strong>Snowplow:</strong> Added a French locale covering menus, notifications, HUD, bookings, and webhook text.</p></div>
+          </li>
+          <li class="bleet">
+            <div class="bleet-avatar" aria-hidden="true">KS</div>
+            <div><h3 class="bleet-head"><strong>Props and version checks &bull; v1.0.0</strong></h3>
+              <p><strong>Roadworks:</strong> Added the job-restricted <code>/roadworks</code> props menu for placing and removing cones, barriers, signs, lights, and equipment, with ghost previews, server-spawned props, server validation for limits/distance/rate, and pickup/removal rules. Added configurable prop settings, English/French menu strings, and the <code>ks_roadworks_version</code> console command. <strong>Snowplow:</strong> Added the <code>ks_snowplow_version</code> console command and configurable public-release update checks.</p></div>
+          </li>
+          <li class="bleet">
+            <div class="bleet-avatar" aria-hidden="true">KS</div>
+            <div><h3 class="bleet-head"><strong>Configurable work-vehicle speed limits &bull; v1.1.0</strong></h3>
+              <p>Both scripts added configurable speed locks for their work vehicles: 75 km/h on highways/freeways and 35 km/h on city streets. The configuration supports highway street patterns, exact street lists, extra vehicle models, and an enable switch.</p></div>
+          </li>
+          <li class="bleet">
+            <div class="bleet-avatar" aria-hidden="true">KS</div>
+            <div><h3 class="bleet-head"><strong>Miles-per-hour speed limits &bull; v1.1.1</strong></h3>
+              <p>Both scripts changed the default speed-limit unit to mph: 45 mph on highways and 25 mph on other roads. Configure <code>Config.SpeedLimit.unit</code> as <code>kmh</code> to use kilometres per hour instead.</p></div>
+          </li>
+          <li class="bleet">
+            <div class="bleet-avatar" aria-hidden="true">KS</div>
+            <div><h3 class="bleet-head"><strong>Job management locations &bull; v1.2.0</strong></h3>
+              <p>Both scripts added boss menus for hiring nearby players and firing employees, locker rooms with personal or shared <code>ox_inventory</code> stashes, and job garages for configured vehicles. The three locations are configurable, with English and French strings.</p></div>
+          </li>
+          <li class="bleet">
+            <div class="bleet-avatar" aria-hidden="true">KS</div>
+            <div><h3 class="bleet-head"><strong>Payout and speed-lock improvements &bull; v1.2.1</strong></h3>
+              <p><strong>Roadworks:</strong> Rebalanced contract pay to roughly one-seventh of its previous values (for example, $150 per pothole task and a $300 completion bonus). Fixed the speed lock so downhill travel and boosts cannot exceed the cap. <strong>Snowplow:</strong> Rebalanced route-section pay to $30–45 with $200–300 bonuses, patrol paychecks to $80–120 with $120–200 bonuses, bail to $250, and bookings to $100–3,000. Fixed speed-limit enforcement and added a minimap fallback circle when a route road segment is not available, upgrading to the road highlight when it becomes available.</p></div>
+          </li>
+          <li class="bleet">
+            <div class="bleet-avatar" aria-hidden="true">KS</div>
+            <div><h3 class="bleet-head"><strong>Speed-limit unit setting &bull; v1.2.2</strong></h3>
+              <p>Both scripts use mph by default for speed-limit settings: 45 mph on highways and 25 mph elsewhere. Set <code>Config.SpeedLimit.unit</code> to <code>kmh</code> to use kilometres per hour instead.</p></div>
+          </li>
+          <li class="bleet">
+            <div class="bleet-avatar" aria-hidden="true">KS</div>
+            <div><h3 class="bleet-head"><strong>Knightshift scripting suite &bull; v2.0</strong> <time datetime="2026-12-25">December 25, 2026</time></h3>
+              <p>The suite standardized its included resource package versions at 2.0. Highlights of the release:</p>
+              <ul class="list mt-3">
+                <li><strong>Roadworks and snowplow:</strong> Added 60-level progression with unlockable areas, vehicles and skills, extended and parking-lot assignments, and depot supervisors. Roadworks includes pothole, marking and barrier contracts; snowplow includes routes, patrol and bookings.</li>
+                <li><strong>Snowplow access:</strong> Plowing is open to everyone by default, with a pay bonus for eligible on-duty snowplow, tow and trucker workers. Deposits can be paid by cash or bank and refunded to the same account.</li>
+                <li><strong>Work companies:</strong> Added player-run roadworks and snowplow companies with invitations, opt-in work sharing, contracts, direct snowplow bookings, company fleets, NPC drivers and loans. An optional phone app provides access to company management.</li>
+                <li><strong>Fishing:</strong> Added a fishing interface, persistent levels, unlockable fish and equipment, boat rentals, player-run charters, commercial fishing and tournaments.</li>
+                <li><strong>Drug processing:</strong> Expanded harvesting and processing across four chains, adding drug effects, persistent character-based addiction, withdrawal and recovery, and medical integration. Emergency-service jobs are restricted from these activities.</li>
+                <li><strong>Shops:</strong> Added player-owned stores, inventory-based restocking, finite synchronized stock for owned stores, storewide sales and itemized purchase history.</li>
+                <li><strong>Traffic:</strong> Added civilian driver personalities, directional emergency-vehicle yielding and road-checked lane changes.</li>
+                <li><strong>Amusement parks:</strong> Added LunaPark tickets, timed passes, park jobs and ride management, alongside Wonderland bumper cars, the Detonator drop tower and Dunk the Clown. Each park uses its own admission items.</li>
+                <li><strong>Behind the scenes:</strong> A shared resource core for startup and database management, plus command and key-binding auditing.</li>
+              </ul></div>
+          </li>
+        </ol>
+        <p class="mt-6">See the public <a class="text-gold underline underline-offset-4" href="https://github.com/CastleGamingOfficial/KnightshiftPublicScripts/blob/main/ks_roadworks/CHANGELOGS.md" target="_blank" rel="noopener noreferrer">Roadworks changelog</a> and <a class="text-gold underline underline-offset-4" href="https://github.com/CastleGamingOfficial/KnightshiftPublicScripts/blob/main/ks_snowplow/CHANGELOGS.md" target="_blank" rel="noopener noreferrer">Snowplow changelog</a> for their earlier public release history.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ I. FOOTER ============ -->
+  <footer class="border-t border-steel bg-slate900">
+    <div class="mx-auto grid max-w-7xl gap-6 px-4 py-10 text-center sm:px-6 md:grid-cols-3 md:items-center md:text-left">
+      <div>
+        <p class="font-display text-2xl font-bold uppercase text-ink">Knightshift <span class="text-gold">RP</span></p>
+        <p class="mono mt-1">State of San Andreas &bull; Los Santos &amp; Blaine County</p>
+      </div>
+      <p class="text-center text-sm">Knightshift RP &mdash; Created under The Serenity Project in partnership with GuberX Gaming</p>
+      <div class="flex flex-col items-center gap-3 md:items-end">
+        <div class="flex flex-wrap justify-center gap-3">
+          <a href="https://cfx.re/join/gaq47kq" target="_blank" rel="noopener noreferrer" class="btn-outline">Connect</a>
+          <button type="button" data-copy-invite class="btn-outline">Copy Invite</button>
+          <a href="https://discord.gg/JYqfQSqgw8" target="_blank" rel="noopener noreferrer" class="btn-gold">Join Discord</a>
+        </div>
+        <p class="text-xs text-silver">&copy; 2026 Knightshift RP</p>
+      </div>
+    </div>
+    <p class="footer-bar mono"><span>Real Stories</span><span aria-hidden="true">&bull;</span><span>Strong Community</span><span aria-hidden="true">&bull;</span><span>Endless Possibilities</span></p>
+    <p class="border-t border-steel px-4 py-4 text-center text-xs text-silver">Not affiliated with Rockstar Games or Take-Two Interactive. 100% Lore-Friendly Community Server.</p>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

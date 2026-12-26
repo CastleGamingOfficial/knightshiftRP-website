@@ -100,13 +100,13 @@
       <div class="mx-auto max-w-6xl">
         <p class="eyebrow reveal">Public Bulletin &bull; Community Updates</p>
         <h2 class="h2 reveal">Knightshift updates</h2>
-        <p class="mb-6"><a class="text-gold underline underline-offset-4" href="#script-updates">Read in-house script updates</a></p>
+        <p class="mb-6"><a class="text-gold underline underline-offset-4" href="patch-notes.html">Read in-house script patch notes</a></p>
         <div class="grid gap-6 lg:grid-cols-[1fr_320px]">
           <ol class="grid gap-4">
             <li class="bleet reveal">
               <div class="bleet-avatar" aria-hidden="true">KS</div>
               <div><p class="bleet-head"><strong>Knightshift RP</strong> <span class="verified" title="Official">&#10003; Official</span></p>
-                <p>Knightshift Roleplay is ready to play. Explore the city, join a department, start a business, or bring your crew. <a class="text-gold underline underline-offset-4" href="#script-updates">Read the latest update notes</a>.</p></div>
+                <p>Knightshift Roleplay is ready to play. Explore the city, join a department, start a business, or bring your crew. <a class="text-gold underline underline-offset-4" href="patch-notes.html">Read the latest update notes</a>.</p></div>
             </li>
             <li class="bleet reveal">
               <div class="bleet-avatar" aria-hidden="true">KS</div>
@@ -116,7 +116,7 @@
             <li class="bleet reveal">
               <div class="bleet-avatar" aria-hidden="true">KS</div>
               <div><p class="bleet-head"><strong>Knightshift RP</strong> <span class="verified">&#10003; Official</span></p>
-                <p>KS-DrugProcessing features four chains, field harvesting, brick pressing and automatic ingredient recovery if a cook fails. Built in-house. <span class="tag">#BuiltInHouse</span></p></div>
+                <p>KS-DrugProcessing features four chains, field harvesting, processing, drug effects and character-based addiction and recovery. Built in-house. <span class="tag">#BuiltInHouse</span></p></div>
             </li>
             <li class="bleet reveal">
               <div class="bleet-avatar" aria-hidden="true">KS</div>
@@ -152,75 +152,7 @@
       <div class="mx-auto max-w-6xl">
         <p class="eyebrow">Built in-house &bull; Release history</p>
         <h2 id="script-updates-title" class="h2">In-house script updates</h2>
-        <p class="mb-6 max-w-3xl">Release notes for Knightshift's in-house scripts. The public roadworks and snowplow changelogs cover releases through v1.2.2; suite v2.0 notes follow. Releases describe the scripts; live availability may differ.</p>
-        <ol class="grid gap-4">
-          <li class="bleet">
-            <div class="bleet-avatar" aria-hidden="true">KS</div>
-            <div><h3 class="bleet-head"><strong>Initial releases &bull; v0.1</strong></h3>
-              <p><strong>Roadworks:</strong> Added a duty-based job with depots, vehicles, Pothole Repair, Road Marking and Barrier Repair contracts, task markers, a HUD, and bank payments with completion bonuses. <strong>Snowplow:</strong> Added depots, vehicle selection, assigned routes, statewide road patrol, raise/lower/angle plow controls, a HUD, and bank payments with a weather bonus.</p></div>
-          </li>
-          <li class="bleet">
-            <div class="bleet-avatar" aria-hidden="true">KS</div>
-            <div><h3 class="bleet-head"><strong>Depots, routes and bookings &bull; v0.2</strong></h3>
-              <p><strong>Roadworks:</strong> Moved depot starts to avoid overlap with snowplow and added a Grapeseed depot/area. <strong>Snowplow:</strong> Added routes and business plow bookings with escrowed payments, operator assignment, lot coverage, cancellation, expiry refunds, and updated Sandy Shores and Grapeseed depots.</p></div>
-          </li>
-          <li class="bleet">
-            <div class="bleet-avatar" aria-hidden="true">KS</div>
-            <div><h3 class="bleet-head"><strong>First public releases &bull; v0.3</strong> <time datetime="2026-12-19">December 19, 2026</time></h3>
-              <p>Both standalone resources were released publicly. <strong>Roadworks:</strong> No functional changes; version aligned with the snowplow update. <strong>Snowplow:</strong> Added an ATV-only Legion Square sidewalk route with lower speed, driver-seat, and server-side checks; the ATV cannot be used for road routes, patrol, or bookings. Added configurable minimap highlights for uncleared route sectors and the ability to clear sectors in any order. Highlights disappear when a sector is accepted; they do not set a GPS waypoint or draw on the road.</p></div>
-          </li>
-          <li class="bleet">
-            <div class="bleet-avatar" aria-hidden="true">KS</div>
-            <div><h3 class="bleet-head"><strong>French language support &bull; v0.3.1</strong></h3>
-              <p><strong>Roadworks:</strong> Added a French locale for the three UI strings using the locale system; server-side error messages remain in English. <strong>Snowplow:</strong> Added a French locale covering menus, notifications, HUD, bookings, and webhook text.</p></div>
-          </li>
-          <li class="bleet">
-            <div class="bleet-avatar" aria-hidden="true">KS</div>
-            <div><h3 class="bleet-head"><strong>Props and version checks &bull; v1.0.0</strong></h3>
-              <p><strong>Roadworks:</strong> Added the job-restricted <code>/roadworks</code> props menu for placing and removing cones, barriers, signs, lights, and equipment, with ghost previews, server-spawned props, server validation for limits/distance/rate, and pickup/removal rules. Added configurable prop settings, English/French menu strings, and the <code>ks_roadworks_version</code> console command. <strong>Snowplow:</strong> Added the <code>ks_snowplow_version</code> console command and configurable public-release update checks.</p></div>
-          </li>
-          <li class="bleet">
-            <div class="bleet-avatar" aria-hidden="true">KS</div>
-            <div><h3 class="bleet-head"><strong>Configurable work-vehicle speed limits &bull; v1.1.0</strong></h3>
-              <p>Both scripts added configurable speed locks for their work vehicles: 75 km/h on highways/freeways and 35 km/h on city streets. The configuration supports highway street patterns, exact street lists, extra vehicle models, and an enable switch.</p></div>
-          </li>
-          <li class="bleet">
-            <div class="bleet-avatar" aria-hidden="true">KS</div>
-            <div><h3 class="bleet-head"><strong>Miles-per-hour speed limits &bull; v1.1.1</strong></h3>
-              <p>Both scripts changed the default speed-limit unit to mph: 45 mph on highways and 25 mph on other roads. Configure <code>Config.SpeedLimit.unit</code> as <code>kmh</code> to use kilometres per hour instead.</p></div>
-          </li>
-          <li class="bleet">
-            <div class="bleet-avatar" aria-hidden="true">KS</div>
-            <div><h3 class="bleet-head"><strong>Job management locations &bull; v1.2.0</strong></h3>
-              <p>Both scripts added boss menus for hiring nearby players and firing employees, locker rooms with personal or shared <code>ox_inventory</code> stashes, and job garages for configured vehicles. The three locations are configurable, with English and French strings.</p></div>
-          </li>
-          <li class="bleet">
-            <div class="bleet-avatar" aria-hidden="true">KS</div>
-            <div><h3 class="bleet-head"><strong>Payout and speed-lock improvements &bull; v1.2.1</strong></h3>
-              <p><strong>Roadworks:</strong> Rebalanced contract pay to roughly one-seventh of its previous values (for example, $150 per pothole task and a $300 completion bonus). Fixed the speed lock so downhill travel and boosts cannot exceed the cap. <strong>Snowplow:</strong> Rebalanced route-section pay to $30–45 with $200–300 bonuses, patrol paychecks to $80–120 with $120–200 bonuses, bail to $250, and bookings to $100–3,000. Fixed speed-limit enforcement and added a minimap fallback circle when a route road segment is not available, upgrading to the road highlight when it becomes available.</p></div>
-          </li>
-          <li class="bleet">
-            <div class="bleet-avatar" aria-hidden="true">KS</div>
-            <div><h3 class="bleet-head"><strong>Speed-limit unit setting &bull; v1.2.2</strong></h3>
-              <p>Both scripts use mph by default for speed-limit settings: 45 mph on highways and 25 mph elsewhere. Set <code>Config.SpeedLimit.unit</code> to <code>kmh</code> to use kilometres per hour instead.</p></div>
-          </li>
-          <li class="bleet">
-            <div class="bleet-avatar" aria-hidden="true">KS</div>
-            <div><h3 class="bleet-head"><strong>Knightshift scripting suite &bull; v2.0</strong> <time datetime="2026-12-25">December 25, 2026</time></h3>
-              <p>The suite standardized its included resource package versions at 2.0. Highlights of the release:</p>
-              <ul class="list mt-3">
-                <li><strong>Roadworks and snowplow:</strong> 60-level progression, unlockable areas, vehicles and skills, parking-lot assignments and depot supervisors.</li>
-                <li><strong>Work companies:</strong> Player-run roadworks and snowplow companies with members, work sharing, contracts, bookings, fleets, NPC drivers, loans and a phone app.</li>
-                <li><strong>Fishing:</strong> Persistent levels, boat rentals, player-run charters, commercial fishing and tournaments.</li>
-                <li><strong>Drug processing:</strong> Harvesting and processing across four chains, drug effects, persistent addiction and recovery, and medical integration.</li>
-                <li><strong>Shops:</strong> Player-owned stores, restocking, synchronized stock, sales and purchase history.</li>
-                <li><strong>Traffic:</strong> Civilian driver personalities, emergency-vehicle yielding and safer lane changes.</li>
-                <li><strong>Amusement parks:</strong> LunaPark tickets, passes, park jobs and ride management, plus Wonderland bumper cars, the Detonator drop tower and Dunk the Clown.</li>
-                <li><strong>Behind the scenes:</strong> A shared resource core for startup and database management, plus command and key-binding auditing.</li>
-              </ul></div>
-          </li>
-        </ol>
-        <p class="mt-6">See the <a class="text-gold underline underline-offset-4" href="https://github.com/CastleGamingOfficial/KnightshiftPublicScripts/blob/main/ks_roadworks/CHANGELOGS.md" target="_blank" rel="noopener noreferrer">Roadworks changelog</a> and <a class="text-gold underline underline-offset-4" href="https://github.com/CastleGamingOfficial/KnightshiftPublicScripts/blob/main/ks_snowplow/CHANGELOGS.md" target="_blank" rel="noopener noreferrer">Snowplow changelog</a> in the public scripts repository for complete details.</p>
+        <p>Find the latest changes and earlier release history on the <a class="text-gold underline underline-offset-4" href="patch-notes.html">patch notes page</a>.</p>
       </div>
     </section>
 
